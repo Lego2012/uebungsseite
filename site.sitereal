@@ -678,7 +678,7 @@
               "tag": "img",
               "attrs": {
                 "builder-data-element": "image",
-                "src": "{props.src}",
+                "src": "{props.src2}",
                 "alt": "",
                 "data-image-widths": "auto",
                 "sizes": "(min-width: 900px) 33vw, 100vw"
@@ -1185,7 +1185,8 @@
                             "link": "{item.data.title}",
                             "content": "<p>{item.data.datum_text}</p>",
                             "href": "{item.url}",
-                            "kurztext": "{item.data.kurztext}"
+                            "kurztext": "{item.data.kurztext}",
+                            "src": "{item.data.titelbild}"
                           }
                         }
                       ],
@@ -1667,7 +1668,7 @@
   },
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
-    "src/components/BlogCard.astro": "caf9e09f077378ff",
+    "src/components/BlogCard.astro": "689db2725b8459cf",
     "src/components/Footer.astro": "9024d4a4e96767fa",
     "src/components/Header.astro": "1f88f327b59efe59",
     "src/components/Navigation.astro": "d017c6b70f36cd34",
@@ -1681,7 +1682,7 @@
     "src/layouts/Base.astro": "5a446e479359991b",
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
     "src/pages/404.astro": "02cccc0c62798c60",
-    "src/pages/artikel.astro": "690bf21d093aebc0",
+    "src/pages/artikel.astro": "4a706d5e3febc23d",
     "src/pages/artikel/[...artikelEntry].astro": "00d9c571d1337480",
     "src/pages/index.astro": "8d51cf2186d0b639",
     "src/pages/seite-drei.astro": "e1ef17961b96ecfd",

@@ -9,14 +9,15 @@ interface Props {
   src?: string;
 }
 const { link = "{item.data.title}", content = "{props.datum}", kurztext = "{props.kurztext}", href = "{item.url}", src = "{item.data.titelbild}" } = Astro.props;
+const props = { link, content, kurztext, href, src };
 ---
 <article class="artikel-archive__card" builder-data-element="div">
-  <SiterealImage src={src} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} class="artikel-archive__image" builder-data-element="image" sizes="(min-width: 900px) 33vw, 100vw" alt="" />
+  <SiterealImage src={props.src2} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} class="artikel-archive__image" builder-data-element="image" sizes="(min-width: 900px) 33vw, 100vw" alt="" />
   <h2 class="artikel-archive__title" builder-data-element="heading">
-    <a class="artikel-archive__link" builder-data-element="link" href={href}>{link}</a>
+    <a class="artikel-archive__link" builder-data-element="link" href={props.href}>{props.link}</a>
   </h2>
-  <div builder-data-element="rich-text"><SiterealRichText html={content} /></div>
-  <p builder-data-element="text">{kurztext}</p>
+  <div builder-data-element="rich-text"><SiterealRichText html={props.content} /></div>
+  <p builder-data-element="text">{props.kurztext}</p>
   <slot />
 </article>
 <style>
