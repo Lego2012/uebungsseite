@@ -413,11 +413,11 @@
         },
         {
           "selector": ".card-grid",
-          "css": "display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, max(12rem, 100% / (3 + 1) + 1px)), 1fr));"
+          "css": "display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, max(12rem, 100% / (3 + 1) + 1px)), 1fr)); gap: var(--space-m);"
         },
         {
           "selector": ".card",
-          "css": "background: var(--neutral-100); padding: var(--space-m);"
+          "css": "background: var(--neutral-100); padding: var(--space-m); border-radius: var(--radius-m);"
         }
       ]
     }
@@ -1249,7 +1249,7 @@
     "src/pages/seite-zwei.astro": "e484cdc9452ea7e2",
     "src/pages/uebung.astro": "0520c9a6e580f679",
     "src/styles/generated/framework.css": "5f47f30a21d6577f",
-    "src/styles/generated/global.css": "900f50059f67c700",
+    "src/styles/generated/global.css": "37f090e96fd2f749",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/templates/tpl-my368b0j-1.css": "18a11d93e353e27b"
   }
