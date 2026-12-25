@@ -406,6 +406,10 @@
         {
           "selector": ".section",
           "css": "padding: var(--space-l);"
+        },
+        {
+          "selector": ".section--alt",
+          "css": "background: var(--neutral-200);"
         }
       ]
     }
@@ -840,9 +844,73 @@
                     "builder-data-element": "heading"
                   },
                   "text": "Dies ist die Startseite"
+                },
+                {
+                  "id": "p-my3dpmh6-266282",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "Das ist ein Übungstext für die Startseite."
+                },
+                {
+                  "id": "button-my3dr0gq-271752",
+                  "tag": "a",
+                  "classes": [
+                    "btn--primary"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "button",
+                    "href": "/uebung",
+                    "data-link-page": "uebung"
+                  },
+                  "text": "Mehr erfahren"
                 }
               ]
             }
+          ],
+          "classes": [
+            "hero"
+          ]
+        },
+        {
+          "id": "section-my3dvn64-277222",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-my3dvn64-277223",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "h2-my3dwbxc-282693",
+                  "tag": "h2",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Zweiter Abschnitt",
+                  "classes": [
+                    "section__title"
+                  ]
+                },
+                {
+                  "id": "p-my3dx2d5-288163",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "Hier üben wir den Aufbau einer zweiten Sektion."
+                }
+              ]
+            }
+          ],
+          "classes": [
+            "section--alt"
           ]
         }
       ],
@@ -1063,12 +1131,12 @@
     "src/layouts/Base.astro": "5a446e479359991b",
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
     "src/pages/404.astro": "02cccc0c62798c60",
-    "src/pages/index.astro": "705e0f9abae21fdc",
+    "src/pages/index.astro": "8d51cf2186d0b639",
     "src/pages/seite-drei.astro": "fbb28e41a8529de7",
     "src/pages/seite-zwei.astro": "14d499855e85e579",
     "src/pages/uebung.astro": "27cdd67201ec1b00",
     "src/styles/generated/framework.css": "5f47f30a21d6577f",
-    "src/styles/generated/global.css": "558684bdc72bf5e1",
+    "src/styles/generated/global.css": "9bfeb4337edc6daf",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/templates/tpl-my368b0j-1.css": "18a11d93e353e27b"
   }

@@ -28,3 +28,7 @@
 .section {
   padding: var(--space-l);
 }
+
+.section--alt {
+  background: var(--neutral-200);
+}
