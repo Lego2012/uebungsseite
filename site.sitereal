@@ -807,7 +807,7 @@
         ],
         "items": [],
         "settings": {
-          "public": false,
+          "public": true,
           "queryable": true,
           "archive": false,
           "routeStyle": "folder",
@@ -882,6 +882,93 @@
           "rules": []
         }
       ]
+    },
+    "_entry-5qnja2ic": {
+      "route": "_entry-5qnja2ic",
+      "title": "{entry.data.title}",
+      "seo": {},
+      "js": "",
+      "root": [
+        {
+          "id": "artikel-entry-section",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "artikel-entry-container",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "artikel-entry-title",
+                  "tag": "h1",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "{entry.data.title}",
+                  "classes": [
+                    "artikel-entry__title"
+                  ],
+                  "name": "Titel"
+                },
+                {
+                  "id": "p-my3gxy1l-321581",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "{entry.data.datum_text}",
+                  "name": "Datum Text"
+                },
+                {
+                  "id": "p-my3gz4do-322026",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "{entry.data.kurztext}",
+                  "name": "Kurztext"
+                },
+                {
+                  "id": "artikel-entry-image",
+                  "tag": "img",
+                  "attrs": {
+                    "builder-data-element": "image",
+                    "src": "{entry.data.titelbild}",
+                    "alt": "",
+                    "data-image-widths": "auto",
+                    "sizes": "100vw"
+                  },
+                  "classes": [
+                    "artikel-entry__image"
+                  ],
+                  "name": "Titelbild"
+                },
+                {
+                  "id": "artikel-entry-content",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "rich-text"
+                  },
+                  "html": "{entry.data.inhalt}",
+                  "classes": [
+                    "artikel-entry__content"
+                  ],
+                  "name": "Inhalt"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            "artikel-entry"
+          ]
+        }
+      ],
+      "stylesheets": []
     },
     "index": {
       "route": "index",
@@ -1328,12 +1415,14 @@
     "src/components/Footer.astro": "9024d4a4e96767fa",
     "src/components/Header.astro": "1f88f327b59efe59",
     "src/components/Navigation.astro": "d017c6b70f36cd34",
+    "src/components/SiterealImage.astro": "5a86e99706fa5e59",
     "src/components/SiterealRichText.astro": "efd09a97816ec4cc",
     "src/content.config.ts": "5906fc1c1a298b37",
-    "src/data/artikel.js": "23994356864d942a",
+    "src/data/artikel.js": "8ca6d62c9df70a16",
     "src/layouts/Base.astro": "5a446e479359991b",
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
     "src/pages/404.astro": "02cccc0c62798c60",
+    "src/pages/artikel/[...artikelEntry].astro": "2edd046a41821051",
     "src/pages/index.astro": "8d51cf2186d0b639",
     "src/pages/seite-drei.astro": "e1ef17961b96ecfd",
     "src/pages/seite-zwei.astro": "e484cdc9452ea7e2",
