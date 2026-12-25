@@ -924,7 +924,7 @@
     },
     "seite-drei": {
       "route": "seite-drei",
-      "title": "Übung drei",
+      "title": "Seite drei",
       "root": [
         {
           "id": "section-my38wcgw-96712",
@@ -946,7 +946,7 @@
                   "attrs": {
                     "builder-data-element": "heading"
                   },
-                  "text": "Seite drei"
+                  "text": "Seite 3"
                 },
                 {
                   "id": "p-my3a2olz-189694",
@@ -1059,7 +1059,7 @@
                   "attrs": {
                     "builder-data-element": "heading"
                   },
-                  "text": "Heading",
+                  "text": "Übungsseite",
                   "classes": [
                     "uebungs-heading"
                   ]
@@ -1139,9 +1139,9 @@
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
     "src/pages/404.astro": "02cccc0c62798c60",
     "src/pages/index.astro": "8d51cf2186d0b639",
-    "src/pages/seite-drei.astro": "06f7c54e7576b561",
+    "src/pages/seite-drei.astro": "6874e0a94473b404",
     "src/pages/seite-zwei.astro": "e484cdc9452ea7e2",
-    "src/pages/uebung.astro": "27cdd67201ec1b00",
+    "src/pages/uebung.astro": "0520c9a6e580f679",
     "src/styles/generated/framework.css": "5f47f30a21d6577f",
     "src/styles/generated/global.css": "9bfeb4337edc6daf",
     "src/styles/generated/reset.css": "0d701446b73740b0",
