@@ -21,6 +21,13 @@
     },
     "folders": {
       "uploads": "src/assets/uploads"
+    },
+    "hosting": {
+      "actions": {
+        "github": true,
+        "host": false
+      },
+      "how": "git"
     }
   },
   "addons": {},
