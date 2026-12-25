@@ -4,10 +4,30 @@
 // behind the consent layer, its inserted components as components.
 import { getImage } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
-import C_HeroComponent from "./HeroComponent.astro";
+import C_Navigation from "./Navigation.astro";
+import C_Header from "./Header.astro";
+import C_Footer from "./Footer.astro";
 
-const { html = '' } = Astro.props;
-const COMPONENTS: Record<string, (props: any) => any> = { "cmp-my36syvo-1": C_HeroComponent };
+const { html: given = '', render, entry, src, ...rest } = Astro.props;
+/* An entry's body is drawn by Astro — its Markdown, its pictures — and what
+   that gives goes through everything below like any markup. An MDX entry is
+   code of the site's own, so it is drawn as it is. */
+const made = typeof render === 'function' ? await render() : null;
+const Body = made?.Content ?? null;
+const mdx = !!made?.mdx;
+/* a picture of an MDX text: one beside the entry is made by Astro, any other
+   goes through the same resizing as a Markdown text's */
+let pictured = '';
+if (src) {
+  const attrs = Object.entries(rest as Record<string, unknown>).filter(([k, v]) => /^[a-z][\w-]*$/i.test(k) && !['widths', 'sizes', 'densities', 'format', 'quality', 'inferSize', 'layout', 'fit', 'position', 'priority'].includes(k) && typeof v !== 'object' && v !== false && v !== undefined);
+  const made = typeof src === 'object' ? await getImage({ ...(rest as any), src }) : null;
+  const all: [string, unknown][] = made ? Object.entries({ src: made.src, ...(made.srcSet?.attribute ? { srcset: made.srcSet.attribute } : {}), ...made.attributes }) : [['src', src], ...attrs];
+  pictured = '<img' + all.filter(([, v]) => v !== undefined && v !== false).map(([k, v]) => ' ' + k + (v === true || v === '' ? '=""' : '="' + String(v).replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '"')).join('') + '>';
+}
+const html = src ? pictured : entry
+  ? (await Astro.slots.render('default')).replace(/<p>\s*(<sitereal-component\b[^>]*><\/sitereal-component>)\s*<\/p>/g, '$1').trim()
+  : Body ? '' : given;
+const COMPONENTS: Record<string, (props: any) => any> = { "cmp-my3860i5-1": C_Navigation, "cmp-my3cuafm-2": C_Header, "cmp-my3d1c0e-3": C_Footer };
 const CONSENT = null;
 const images = import.meta.glob(['../../public/**/*.{jpg,jpeg,png,webp,avif,JPG,JPEG,PNG,WEBP,AVIF}', '../assets/**/*.{jpg,jpeg,png,webp,avif,JPG,JPEG,PNG,WEBP,AVIF}'], { eager: true, import: 'default' }) as Record<string, ImageMetadata>;
 /* the built address of a picture of the site's own the service does not resize */
@@ -296,4 +316,4 @@ for (const { at: from, end } of tagsNamed(source, 'sitereal-component')) {
 }
 parts.push({ html: await prepare(source.slice(at)) });
 ---
-{parts.map((p) => { const C = p.c; return C ? <C {...p.props} /> : p.html ? <Fragment set:html={p.html} /> : null; })}
+{Body ? (mdx ? <Body components={{ img: Astro.self }} /> : <Astro.self entry><Body /></Astro.self>) : parts.map((p) => { const C = p.c; return C ? <C {...p.props} /> : p.html ? <Fragment set:html={p.html} /> : null; })}

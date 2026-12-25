@@ -421,7 +421,7 @@
         },
         {
           "selector": ".btn--primary",
-          "css": "&:focus-visible {\n  outline: 2px solid currentColor;\n  outline-offset: 3px;\n}"
+          "css": "&:focus-visible {\n  outline: 2px solid var(--primary);\n  outline-offset: 3px;\n}"
         }
       ]
     }
@@ -762,7 +762,53 @@
   "snippets": [],
   "files": "astro",
   "collections": {
-    "collections": [],
+    "collections": [
+      {
+        "id": "5qnja2ic",
+        "name": "Artikel",
+        "slug": "artikel",
+        "fields": [
+          {
+            "id": "title",
+            "name": "Title",
+            "type": "text",
+            "builtin": true
+          },
+          {
+            "id": "slug",
+            "name": "Slug",
+            "type": "text",
+            "builtin": true
+          },
+          {
+            "id": "f-9jvy5hx",
+            "name": "Datum",
+            "key": "datum",
+            "type": "date"
+          },
+          {
+            "id": "f-2flnypz",
+            "name": "Kurztext",
+            "key": "kurztext",
+            "type": "text"
+          },
+          {
+            "id": "f-enf8v0g",
+            "name": "Inhalt",
+            "key": "inhalt",
+            "type": "richtext"
+          }
+        ],
+        "items": [],
+        "settings": {
+          "public": false,
+          "queryable": true,
+          "archive": false,
+          "routeStyle": "folder",
+          "storage": "astro"
+        }
+      }
+    ],
     "taxonomies": []
   },
   "sources": [],
@@ -1276,7 +1322,9 @@
     "src/components/Footer.astro": "9024d4a4e96767fa",
     "src/components/Header.astro": "1f88f327b59efe59",
     "src/components/Navigation.astro": "d017c6b70f36cd34",
-    "src/components/SiterealRichText.astro": "ed5cfa0b91442fef",
+    "src/components/SiterealRichText.astro": "efd09a97816ec4cc",
+    "src/content.config.ts": "d654406b3ef529ab",
+    "src/data/artikel.js": "be724a5eda254b12",
     "src/layouts/Base.astro": "5a446e479359991b",
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
     "src/pages/404.astro": "02cccc0c62798c60",
@@ -1285,7 +1333,7 @@
     "src/pages/seite-zwei.astro": "e484cdc9452ea7e2",
     "src/pages/uebung.astro": "0520c9a6e580f679",
     "src/styles/generated/framework.css": "5f47f30a21d6577f",
-    "src/styles/generated/global.css": "4a0515490e849734",
+    "src/styles/generated/global.css": "47099c2e092a12fc",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/templates/tpl-my368b0j-1.css": "18a11d93e353e27b"
   }
