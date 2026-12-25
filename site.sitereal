@@ -690,7 +690,8 @@
                     "data-image-widths": "auto",
                     "sizes": "100vw"
                   },
-                  "name": "Beitragsbild"
+                  "name": "Beitragsbild",
+                  "tagFrom": "{props.src}"
                 }
               ]
             },
@@ -701,7 +702,8 @@
                 "builder-data-element": "heading"
               },
               "text": "{props.heading}",
-              "name": "Cardtitel"
+              "name": "Cardtitel",
+              "tagFrom": "{props.heading}"
             },
             {
               "id": "p-my3kdu2l-348074",
@@ -710,7 +712,8 @@
                 "builder-data-element": "text"
               },
               "text": "{props.text}",
-              "name": "Kurztext"
+              "name": "Kurztext",
+              "tagFrom": "{props.text}"
             },
             {
               "id": "p-my3kgu3k-353545",
@@ -719,7 +722,8 @@
                 "builder-data-element": "text"
               },
               "text": "{props.datum}",
-              "name": "Datum"
+              "name": "Datum",
+              "tagFrom": "{props.datum}"
             }
           ],
           "classes": [
@@ -1648,7 +1652,7 @@
   },
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
-    "src/components/BlogCard.astro": "861da84c912660a9",
+    "src/components/BlogCard.astro": "f16e1d698f7a8eec",
     "src/components/Footer.astro": "9024d4a4e96767fa",
     "src/components/Header.astro": "1f88f327b59efe59",
     "src/components/Navigation.astro": "d017c6b70f36cd34",

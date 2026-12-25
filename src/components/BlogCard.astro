@@ -7,14 +7,17 @@ interface Props {
   datum?: string;
 }
 const { src = "/placeholder.svg", heading = "Heading", text = "Text goes here.", datum = "Text goes here." } = Astro.props;
+const HeadingTag: any = heading || "h2";
+const TextTag: any = text || "p";
+const DatumTag: any = datum || "p";
 ---
 <article class="artikel-archive__card" builder-data-element="div">
   <figure builder-data-element="figure">
     <SiterealImage src={src} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} builder-data-element="image" sizes="100vw" alt="" />
   </figure>
-  <h2 builder-data-element="heading">{heading}</h2>
-  <p builder-data-element="text">{text}</p>
-  <p builder-data-element="text">{datum}</p>
+  <HeadingTag builder-data-element="heading">{heading}</HeadingTag>
+  <TextTag builder-data-element="text">{text}</TextTag>
+  <DatumTag builder-data-element="text">{datum}</DatumTag>
 </article>
 <style>
   /* BlogCard */
