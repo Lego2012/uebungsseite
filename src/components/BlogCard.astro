@@ -1,24 +1,20 @@
 ---
-import SiterealRichText from './SiterealRichText.astro';
 import SiterealImage from '../components/SiterealImage.astro';
 interface Props {
-  link?: string;
-  content?: string;
-  kurztext?: string;
-  href?: string;
   src?: string;
+  heading?: string;
+  text?: string;
+  datum?: string;
 }
-const { link = "{item.data.title}", content = "{props.datum}", kurztext = "{props.kurztext}", href = "{item.url}", src = "{item.data.titelbild}" } = Astro.props;
-const props = { link, content, kurztext, href, src };
+const { src = "/placeholder.svg", heading = "Heading", text = "Text goes here.", datum = "Text goes here." } = Astro.props;
 ---
 <article class="artikel-archive__card" builder-data-element="div">
-  <SiterealImage src={props.src2} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} class="artikel-archive__image" builder-data-element="image" sizes="(min-width: 900px) 33vw, 100vw" alt="" />
-  <h2 class="artikel-archive__title" builder-data-element="heading">
-    <a class="artikel-archive__link" builder-data-element="link" href={props.href}>{props.link}</a>
-  </h2>
-  <div builder-data-element="rich-text"><SiterealRichText html={props.content} /></div>
-  <p builder-data-element="text">{props.kurztext}</p>
-  <slot />
+  <figure builder-data-element="figure">
+    <SiterealImage src={src} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} builder-data-element="image" sizes="100vw" alt="" />
+  </figure>
+  <h2 builder-data-element="heading">{heading}</h2>
+  <p builder-data-element="text">{text}</p>
+  <p builder-data-element="text">{datum}</p>
 </article>
 <style>
   /* BlogCard */

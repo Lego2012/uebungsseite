@@ -674,71 +674,52 @@
           },
           "children": [
             {
-              "id": "img-my3hpwhr-322950",
-              "tag": "img",
+              "id": "figure-my3kdi2z-348072",
+              "tag": "figure",
               "attrs": {
-                "builder-data-element": "image",
-                "src": "{props.src2}",
-                "alt": "",
-                "data-image-widths": "auto",
-                "sizes": "(min-width: 900px) 33vw, 100vw"
+                "builder-data-element": "figure"
               },
-              "classes": [
-                "artikel-archive__image"
-              ],
-              "name": "Bild"
+              "children": [
+                {
+                  "id": "img-my3kdi2z-348071",
+                  "tag": "img",
+                  "attrs": {
+                    "builder-data-element": "image",
+                    "src": "{props.src}",
+                    "alt": "",
+                    "data-image-widths": "auto",
+                    "sizes": "100vw"
+                  },
+                  "name": "Beitragsbild"
+                }
+              ]
             },
             {
-              "id": "h2-my3hpwhr-322951",
+              "id": "h2-my3kdpv9-348073",
               "tag": "h2",
               "attrs": {
                 "builder-data-element": "heading"
               },
-              "classes": [
-                "artikel-archive__title"
-              ],
-              "children": [
-                {
-                  "id": "a-my3hpwhr-322952",
-                  "tag": "a",
-                  "attrs": {
-                    "builder-data-element": "link",
-                    "href": "{props.href}"
-                  },
-                  "text": "{props.link}",
-                  "classes": [
-                    "artikel-archive__link"
-                  ],
-                  "name": "Link"
-                }
-              ],
-              "name": "Titel"
+              "text": "{props.heading}",
+              "name": "Cardtitel"
             },
             {
-              "id": "p-my3hpwhr-322953",
-              "tag": "div",
-              "attrs": {
-                "builder-data-element": "rich-text"
-              },
-              "name": "Datum",
-              "html": "{props.content}"
-            },
-            {
-              "id": "p-my3hpwhr-322954",
+              "id": "p-my3kdu2l-348074",
               "tag": "p",
               "attrs": {
                 "builder-data-element": "text"
               },
-              "text": "{props.kurztext}",
+              "text": "{props.text}",
               "name": "Kurztext"
             },
             {
-              "id": "slot-my3ilb6j-328568",
-              "tag": "slot",
+              "id": "p-my3kgu3k-353545",
+              "tag": "p",
               "attrs": {
-                "builder-data-element": "slot"
+                "builder-data-element": "text"
               },
-              "children": []
+              "text": "{props.datum}",
+              "name": "Datum"
             }
           ],
           "classes": [
@@ -765,30 +746,24 @@
       ],
       "props": [
         {
-          "name": "link",
-          "type": "text",
-          "value": "{item.data.title}"
-        },
-        {
-          "name": "content",
-          "type": "richtext",
-          "value": "{props.datum}"
-        },
-        {
-          "name": "kurztext",
-          "type": "text",
-          "value": "{props.kurztext}"
-        },
-        {
-          "name": "href",
-          "type": "text",
-          "value": "{item.url}",
-          "label": ""
-        },
-        {
           "name": "src",
           "type": "media",
-          "value": "{item.data.titelbild}"
+          "value": "/placeholder.svg"
+        },
+        {
+          "name": "heading",
+          "type": "text",
+          "value": "Heading"
+        },
+        {
+          "name": "text",
+          "type": "text",
+          "value": "Text goes here."
+        },
+        {
+          "name": "datum",
+          "type": "text",
+          "value": "Text goes here."
         }
       ]
     }
@@ -1160,7 +1135,8 @@
                   "text": "Blog",
                   "classes": [
                     "artikel-archive__heading"
-                  ]
+                  ],
+                  "name": "Seitentitel"
                 },
                 {
                   "id": "div-my3hcbox-322372",
@@ -1182,11 +1158,14 @@
                           "component": "cmp-my3hpwhr-4",
                           "children": [],
                           "props": {
-                            "link": "{item.data.title}",
-                            "content": "<p>{item.data.datum_text}</p>",
-                            "href": "{item.url}",
-                            "kurztext": "{item.data.kurztext}",
-                            "src": "{item.data.titelbild}"
+                            "link": "",
+                            "content": "",
+                            "href": "",
+                            "kurztext": "",
+                            "src": "{item.data.titelbild}",
+                            "heading": "{item.data.title}",
+                            "text": "{item.data.kurztext}",
+                            "datum": "{item.data.datum_text}"
                           }
                         }
                       ],
@@ -1203,7 +1182,8 @@
                   ],
                   "classes": [
                     "artikel-archive__grid"
-                  ]
+                  ],
+                  "name": "Card Grid"
                 }
               ]
             }
@@ -1668,7 +1648,7 @@
   },
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
-    "src/components/BlogCard.astro": "689db2725b8459cf",
+    "src/components/BlogCard.astro": "861da84c912660a9",
     "src/components/Footer.astro": "9024d4a4e96767fa",
     "src/components/Header.astro": "1f88f327b59efe59",
     "src/components/Navigation.astro": "d017c6b70f36cd34",
@@ -1682,7 +1662,7 @@
     "src/layouts/Base.astro": "5a446e479359991b",
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
     "src/pages/404.astro": "02cccc0c62798c60",
-    "src/pages/artikel.astro": "4a706d5e3febc23d",
+    "src/pages/artikel.astro": "a5f7f147f5d1b98c",
     "src/pages/artikel/[...artikelEntry].astro": "00d9c571d1337480",
     "src/pages/index.astro": "8d51cf2186d0b639",
     "src/pages/seite-drei.astro": "e1ef17961b96ecfd",
