@@ -954,7 +954,8 @@
                   "attrs": {
                     "builder-data-element": "heading"
                   },
-                  "text": "Seite 3"
+                  "text": "Seite 3",
+                  "name": "Titel"
                 },
                 {
                   "id": "p-my3a2olz-189694",
@@ -965,7 +966,8 @@
                   "text": "Hier liegt der Inhalt dieser Seite.",
                   "classes": [
                     "section__text"
-                  ]
+                  ],
+                  "name": "Text"
                 },
                 {
                   "id": "h2-my3f2fbu-320993",
@@ -976,7 +978,8 @@
                   "text": "Kartenraster",
                   "classes": [
                     "section__title"
-                  ]
+                  ],
+                  "name": "Titel"
                 },
                 {
                   "id": "div-my3eldq7-293634",
@@ -998,7 +1001,8 @@
                           "attrs": {
                             "builder-data-element": "heading"
                           },
-                          "text": "Karte 1"
+                          "text": "Karte 1",
+                          "name": "Titel"
                         },
                         {
                           "id": "p-my3es9yr-315517",
@@ -1006,12 +1010,17 @@
                           "attrs": {
                             "builder-data-element": "text"
                           },
-                          "text": "Beispieltext für Karte 1."
+                          "text": "Beispieltext für Karte 1.",
+                          "classes": [
+                            "section__text"
+                          ],
+                          "name": "Text"
                         }
                       ],
                       "classes": [
                         "card"
-                      ]
+                      ],
+                      "name": "Card"
                     },
                     {
                       "id": "div-my3eofmu-304577",
@@ -1026,7 +1035,8 @@
                           "attrs": {
                             "builder-data-element": "heading"
                           },
-                          "text": "Karte 2"
+                          "text": "Karte 2",
+                          "name": "Titel"
                         },
                         {
                           "id": "p-my3et9h7-315521",
@@ -1034,12 +1044,17 @@
                           "attrs": {
                             "builder-data-element": "text"
                           },
-                          "text": "Beispieltext für Karte 2."
+                          "text": "Beispieltext für Karte 2.",
+                          "classes": [
+                            "section__text"
+                          ],
+                          "name": "Text"
                         }
                       ],
                       "classes": [
                         "card"
-                      ]
+                      ],
+                      "name": "Card"
                     },
                     {
                       "id": "div-my3eodyn-304576",
@@ -1054,7 +1069,8 @@
                           "attrs": {
                             "builder-data-element": "heading"
                           },
-                          "text": "Karte 3"
+                          "text": "Karte 3",
+                          "name": "Titel"
                         },
                         {
                           "id": "p-my3etbd8-315523",
@@ -1062,12 +1078,17 @@
                           "attrs": {
                             "builder-data-element": "text"
                           },
-                          "text": "Beispieltext für Karte 3."
+                          "text": "Beispieltext für Karte 3.",
+                          "classes": [
+                            "section__text"
+                          ],
+                          "name": "Text"
                         }
                       ],
                       "classes": [
                         "card"
-                      ]
+                      ],
+                      "name": "Card"
                     }
                   ],
                   "classes": [
@@ -1256,7 +1277,7 @@
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
     "src/pages/404.astro": "02cccc0c62798c60",
     "src/pages/index.astro": "8d51cf2186d0b639",
-    "src/pages/seite-drei.astro": "c59556cfcc454f7a",
+    "src/pages/seite-drei.astro": "e1ef17961b96ecfd",
     "src/pages/seite-zwei.astro": "e484cdc9452ea7e2",
     "src/pages/uebung.astro": "0520c9a6e580f679",
     "src/styles/generated/framework.css": "5f47f30a21d6577f",
