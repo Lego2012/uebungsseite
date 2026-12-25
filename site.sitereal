@@ -968,6 +968,14 @@
                   ]
                 },
                 {
+                  "id": "h2-my3f2fbu-320993",
+                  "tag": "h2",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Kartenraster"
+                },
+                {
                   "id": "div-my3eldq7-293634",
                   "tag": "div",
                   "attrs": {
@@ -1245,7 +1253,7 @@
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
     "src/pages/404.astro": "02cccc0c62798c60",
     "src/pages/index.astro": "8d51cf2186d0b639",
-    "src/pages/seite-drei.astro": "5089e778a5f8f436",
+    "src/pages/seite-drei.astro": "c2b1120d72403603",
     "src/pages/seite-zwei.astro": "e484cdc9452ea7e2",
     "src/pages/uebung.astro": "0520c9a6e580f679",
     "src/styles/generated/framework.css": "5f47f30a21d6577f",
