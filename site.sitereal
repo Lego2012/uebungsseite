@@ -797,6 +797,12 @@
             "name": "Inhalt",
             "key": "inhalt",
             "type": "richtext"
+          },
+          {
+            "id": "f-w4ekftw",
+            "name": "Titelbild",
+            "key": "titelbild",
+            "type": "image"
           }
         ],
         "items": [],
@@ -1323,8 +1329,8 @@
     "src/components/Header.astro": "1f88f327b59efe59",
     "src/components/Navigation.astro": "d017c6b70f36cd34",
     "src/components/SiterealRichText.astro": "efd09a97816ec4cc",
-    "src/content.config.ts": "d654406b3ef529ab",
-    "src/data/artikel.js": "be724a5eda254b12",
+    "src/content.config.ts": "5906fc1c1a298b37",
+    "src/data/artikel.js": "23994356864d942a",
     "src/layouts/Base.astro": "5a446e479359991b",
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
     "src/pages/404.astro": "02cccc0c62798c60",

@@ -12,6 +12,7 @@ const artikel = defineCollection({
     datum: z.union([z.string(), z.date()]).optional(),
     kurztext: z.string().optional(),
     inhalt: z.string().optional(),
+    titelbild: z.string().optional(),
     created: z.string().optional(),
     order: z.number().optional(),
     draft: z.boolean().optional(),
