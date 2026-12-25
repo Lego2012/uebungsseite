@@ -2,9 +2,9 @@
 id: "kxtypcrr"
 title: "Klassen und Design Tokens"
 slug: "klassen-und-design-tokens"
-datum: "2026-12-24"
 kurztext: "Klassen bündeln wiederverwendbare Gestaltung. Design-Tokens halten Farben, Abstände und Schriftgrößen zentral."
 titelbild: "/src/assets/uploads/redmond-o-kelly-AHeisH4SsAE-unsplash.webp"
+datum: "22.12.2026"
 created: "2026-12-25T20:59:37.311Z"
 order: 2000
 ---

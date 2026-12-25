@@ -717,6 +717,15 @@
               "text": "{props.text}",
               "name": "Kurztext",
               "tagFrom": "{props.text}"
+            },
+            {
+              "id": "p-my3l99s3-14690",
+              "tag": "p",
+              "attrs": {
+                "builder-data-element": "text"
+              },
+              "text": "{props.datum}",
+              "name": "Datum"
             }
           ],
           "classes": [
@@ -764,7 +773,7 @@
         {
           "name": "datum",
           "type": "text",
-          "value": "Text goes here."
+          "value": "Datum"
         }
       ]
     }
@@ -887,10 +896,10 @@
             "builtin": true
           },
           {
-            "id": "f-9jvy5hx",
+            "id": "f-7o6v9cb",
             "name": "Datum",
             "key": "datum",
-            "type": "date"
+            "type": "text"
           },
           {
             "id": "f-2flnypz",
@@ -1237,7 +1246,7 @@
                             "src": "{item.data.titelbild}",
                             "heading": "{item.data.title}",
                             "text": "{item.data.kurztext}",
-                            "datum": "{item.data.datum_text}"
+                            "datum": "{item.data.datum}"
                           }
                         }
                       ],
@@ -1720,21 +1729,21 @@
   },
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
-    "src/components/BlogCard.astro": "e149f3b347fa8011",
+    "src/components/BlogCard.astro": "da84f72a8a89dcdf",
     "src/components/Footer.astro": "9024d4a4e96767fa",
     "src/components/Header.astro": "1f88f327b59efe59",
     "src/components/Navigation.astro": "d017c6b70f36cd34",
     "src/components/SiterealImage.astro": "5a86e99706fa5e59",
     "src/components/SiterealRichText.astro": "6f3083c2ead1b98d",
-    "src/content.config.ts": "5906fc1c1a298b37",
-    "src/content/artikel/ein-responsives-grid-mit-sitereal.md": "5fa63bb31885c27f",
-    "src/content/artikel/klassen-und-design-tokens.md": "4041861d44dc62cd",
-    "src/content/artikel/sections-und-container-in-sitereal.md": "67b456f3ad229486",
-    "src/data/artikel.js": "8ca6d62c9df70a16",
+    "src/content.config.ts": "24a73a839d7cfe83",
+    "src/content/artikel/ein-responsives-grid-mit-sitereal.md": "aded14cb18099862",
+    "src/content/artikel/klassen-und-design-tokens.md": "290f03de2d66e2fd",
+    "src/content/artikel/sections-und-container-in-sitereal.md": "05791a5a9c24487e",
+    "src/data/artikel.js": "6374e31659fe2796",
     "src/layouts/Base.astro": "5a446e479359991b",
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
     "src/pages/404.astro": "02cccc0c62798c60",
-    "src/pages/artikel.astro": "a5f7f147f5d1b98c",
+    "src/pages/artikel.astro": "e6038e6de8643c6f",
     "src/pages/artikel/[...artikelEntry].astro": "00d9c571d1337480",
     "src/pages/index.astro": "8d51cf2186d0b639",
     "src/pages/seite-drei.astro": "e1ef17961b96ecfd",
