@@ -993,7 +993,7 @@
                   "attrs": {
                     "builder-data-element": "heading"
                   },
-                  "text": "Dies ist Seite 2",
+                  "text": "Seite 2",
                   "classes": [
                     "section__title"
                   ]
@@ -1133,7 +1133,7 @@
     "src/pages/404.astro": "02cccc0c62798c60",
     "src/pages/index.astro": "8d51cf2186d0b639",
     "src/pages/seite-drei.astro": "fbb28e41a8529de7",
-    "src/pages/seite-zwei.astro": "14d499855e85e579",
+    "src/pages/seite-zwei.astro": "3236148b949c1111",
     "src/pages/uebung.astro": "27cdd67201ec1b00",
     "src/styles/generated/framework.css": "5f47f30a21d6577f",
     "src/styles/generated/global.css": "9bfeb4337edc6daf",
