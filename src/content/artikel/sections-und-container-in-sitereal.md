@@ -6,7 +6,6 @@ datum: "2026-12-25"
 kurztext: "Sections bilden breite Seitenbereiche. Der Container hält den Inhalt darin auf einer gut lesbaren Breite."
 created: "2026-12-25T20:57:15.224Z"
 order: 1000
-draft: true
 ---
 
 Eine Section bildet einen Bereich, der sich über die ganze Bildschirmbreite erstrecken kann. Deshalb eignet sie sich auch für Hintergrundfarben, die bis an den Rand laufen.
