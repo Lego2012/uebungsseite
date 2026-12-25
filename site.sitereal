@@ -946,7 +946,7 @@
                   "attrs": {
                     "builder-data-element": "heading"
                   },
-                  "text": "Übung drei"
+                  "text": "Seite drei"
                 },
                 {
                   "id": "p-my3a2olz-189694",
@@ -1133,7 +1133,7 @@
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
     "src/pages/404.astro": "02cccc0c62798c60",
     "src/pages/index.astro": "8d51cf2186d0b639",
-    "src/pages/seite-drei.astro": "fbb28e41a8529de7",
+    "src/pages/seite-drei.astro": "778d61793da18978",
     "src/pages/seite-zwei.astro": "e484cdc9452ea7e2",
     "src/pages/uebung.astro": "27cdd67201ec1b00",
     "src/styles/generated/framework.css": "5f47f30a21d6577f",
