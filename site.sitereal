@@ -485,6 +485,27 @@
                           "tag": "a",
                           "attrs": {
                             "builder-data-element": "nav-link",
+                            "href": "/",
+                            "data-nav-part": "link",
+                            "data-link-page": "index"
+                          },
+                          "text": "Start"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "li-my3di3ug-260811",
+                      "tag": "li",
+                      "attrs": {
+                        "builder-data-element": "nav-item",
+                        "data-nav-part": "item"
+                      },
+                      "children": [
+                        {
+                          "id": "a-my3di3ug-260812",
+                          "tag": "a",
+                          "attrs": {
+                            "builder-data-element": "nav-link",
                             "href": "/uebung",
                             "data-nav-part": "link"
                           },
@@ -776,10 +797,49 @@
                   ],
                   "attrs": {
                     "builder-data-element": "button",
-                    "href": "/uebung",
-                    "data-link-page": "uebung"
+                    "href": "/",
+                    "data-link-page": "index"
                   },
                   "text": "Zur Übungsseite"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    },
+    "index": {
+      "route": "index",
+      "title": "Startseite",
+      "root": [
+        {
+          "id": "section-my3dgxdt-255339",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-my3dgxdt-255340",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "h2-my3dh1k6-260810",
+                  "tag": "h1",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Dies ist die Startseite"
                 }
               ]
             }
@@ -998,11 +1058,12 @@
     "public/scripts/nav.js": "a72c00765ce02ef4",
     "src/components/Footer.astro": "9024d4a4e96767fa",
     "src/components/Header.astro": "1f88f327b59efe59",
-    "src/components/Navigation.astro": "ce22b40c815253d0",
+    "src/components/Navigation.astro": "d017c6b70f36cd34",
     "src/components/SiterealRichText.astro": "ed5cfa0b91442fef",
     "src/layouts/Base.astro": "5a446e479359991b",
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
-    "src/pages/404.astro": "c150a65b2231d6e1",
+    "src/pages/404.astro": "02cccc0c62798c60",
+    "src/pages/index.astro": "705e0f9abae21fdc",
     "src/pages/seite-drei.astro": "fbb28e41a8529de7",
     "src/pages/seite-zwei.astro": "14d499855e85e579",
     "src/pages/uebung.astro": "27cdd67201ec1b00",
