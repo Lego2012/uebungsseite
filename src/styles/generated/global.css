@@ -38,5 +38,18 @@
 }
 
 .card {
-  background: var(--neutral-100); padding: var(--space-m); border-radius: var(--radius-m);
+  background: var(--neutral-100);
+  padding: var(--space-m);
+  border-radius: var(--radius-m);
+  transition: transform 160ms ease;
+  &:hover {
+    transform: translateY(-2px);
+  }
+}
+
+.btn--primary {
+  &:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
 }
