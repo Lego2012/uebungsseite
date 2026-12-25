@@ -4,6 +4,7 @@ title: "Ein responsives Grid mit sitereal"
 slug: "ein-responsives-grid-mit-sitereal"
 datum: "2026-12-23"
 kurztext: "Mit einem Grid-Container ordnest du Karten nebeneinander an und lässt sie bei schmalem Platz automatisch umbrechen."
+titelbild: "/src/assets/uploads/phil-hearing-8s6VPv9qvtg-unsplash.webp"
 created: "2026-12-25T21:00:54.958Z"
 order: 3000
 ---
