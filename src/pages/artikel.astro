@@ -20,7 +20,7 @@ artikelEntries = artikelEntries.slice().sort((a, b) => -1 * ((x, y) => typeof x 
       <h1 class="artikel-archive__heading" builder-data-element="heading">Blog</h1>
       <div class="artikel-archive__grid" builder-data-element="div">
         {artikelEntries.map((item) => (
-          <BlogCard />
+          <BlogCard link={item.data.title} content={"<p>{item.data.datum_text}</p>"} kurztext={item.data.kurztext} href={item.url} />
         ))}
       </div>
     </div>
