@@ -1,0 +1,28 @@
+---
+import '../styles/generated/reset.css';
+import Base from '../layouts/Base.astro';
+import BlogCard from '../components/BlogCard.astro';
+import '../styles/generated/framework.css';
+import '../styles/generated/global.css';
+import '../styles/generated/pages/artikel.css';
+import { entries as artikelEntriesData } from "../data/artikel.js";
+let artikelEntries: Record<string, any>[] = artikelEntriesData;
+artikelEntries = artikelEntries.slice().sort((a, b) => -1 * ((x, y) => typeof x === 'number' && typeof y === 'number' ? x - y : ((x) => x instanceof Date ? x.toISOString() : String(x ?? ''))(x).localeCompare(((x) => x instanceof Date ? x.toISOString() : String(x ?? ''))(y)))((a.data?.created ?? a.created), (b.data?.created ?? b.created)));
+---
+<Base title="Artikel" siteName="Übungsseite" lang="de">
+  <Fragment slot="head">
+    <link rel="icon" href="/favicon.svg?v=71b5bc0159" type="image/svg+xml" />
+    <meta property="og:locale" content="de_DE" />
+    <meta name="author" content="Übungsseite" />
+  </Fragment>
+  <section class="artikel-archive" builder-data-element="section">
+    <div builder-data-element="container">
+      <h1 class="artikel-archive__heading" builder-data-element="heading">Blog</h1>
+      <div class="artikel-archive__grid" builder-data-element="div">
+        {artikelEntries.map((item) => (
+          <BlogCard />
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>

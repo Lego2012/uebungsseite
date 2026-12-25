@@ -661,6 +661,123 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cmp-my3hpwhr-4",
+      "name": "BlogCard",
+      "root": [
+        {
+          "id": "article-my3hpwhr-322949",
+          "tag": "article",
+          "attrs": {
+            "builder-data-element": "div"
+          },
+          "children": [
+            {
+              "id": "img-my3hpwhr-322950",
+              "tag": "img",
+              "attrs": {
+                "builder-data-element": "image",
+                "src": "{item.data.titelbild}",
+                "alt": "",
+                "data-image-widths": "auto",
+                "sizes": "(min-width: 900px) 33vw, 100vw"
+              },
+              "classes": [
+                "artikel-archive__image"
+              ],
+              "name": "Bild"
+            },
+            {
+              "id": "h2-my3hpwhr-322951",
+              "tag": "h2",
+              "attrs": {
+                "builder-data-element": "heading"
+              },
+              "classes": [
+                "artikel-archive__title"
+              ],
+              "children": [
+                {
+                  "id": "a-my3hpwhr-322952",
+                  "tag": "a",
+                  "attrs": {
+                    "builder-data-element": "link",
+                    "href": "{props.href}"
+                  },
+                  "text": "{props.link}",
+                  "classes": [
+                    "artikel-archive__link"
+                  ],
+                  "name": "Link"
+                }
+              ],
+              "name": "Titel"
+            },
+            {
+              "id": "p-my3hpwhr-322953",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "rich-text"
+              },
+              "name": "Datum",
+              "html": "{props.content}"
+            },
+            {
+              "id": "p-my3hpwhr-322954",
+              "tag": "p",
+              "attrs": {
+                "builder-data-element": "text"
+              },
+              "text": "{props.kurztext}",
+              "name": "Kurztext"
+            }
+          ],
+          "classes": [
+            "artikel-archive__card"
+          ]
+        }
+      ],
+      "shape": "plain",
+      "stylesheets": [
+        {
+          "id": "cmpcss-sheet-my3hpwhs-8",
+          "name": "BlogCard",
+          "rules": [
+            {
+              "selector": ".artikel-archive__card",
+              "css": "display: flex;\nflex-direction: column;\ngap: var(--space-xs, 0.75rem);"
+            },
+            {
+              "selector": ".artikel-archive__image",
+              "css": "aspect-ratio: 4 / 3;\nobject-fit: cover;\ninline-size: 100%;"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "name": "link",
+          "type": "text",
+          "value": "{item.data.title}"
+        },
+        {
+          "name": "content",
+          "type": "richtext",
+          "value": "{props.datum}"
+        },
+        {
+          "name": "kurztext",
+          "type": "text",
+          "value": "{props.kurztext}"
+        },
+        {
+          "name": "href",
+          "type": "text",
+          "value": "{item.url}",
+          "label": ""
+        }
+      ]
     }
   ],
   "templates": [
@@ -809,9 +926,10 @@
         "settings": {
           "public": true,
           "queryable": true,
-          "archive": false,
+          "archive": true,
           "routeStyle": "folder",
-          "storage": "astro"
+          "storage": "astro",
+          "archivePage": "artikel"
         }
       }
     ],
@@ -1001,6 +1119,91 @@
         }
       ],
       "stylesheets": []
+    },
+    "artikel": {
+      "route": "artikel",
+      "title": "Artikel",
+      "root": [
+        {
+          "id": "section-my3hcboy-322375",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-my3hcboy-322374",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "h2-my3hcbox-322373",
+                  "tag": "h1",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Blog",
+                  "classes": [
+                    "artikel-archive__heading"
+                  ]
+                },
+                {
+                  "id": "div-my3hcbox-322372",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "loop-my3hcbox-322371",
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "children": [
+                        {
+                          "id": "cmp-my3hpwhr-322948",
+                          "tag": "div",
+                          "component": "cmp-my3hpwhr-4"
+                        }
+                      ],
+                      "loop": {
+                        "source": "astro",
+                        "collection": "5qnja2ic",
+                        "collectionSlug": "artikel",
+                        "itemName": "item",
+                        "sortBy": "created",
+                        "sortDir": "desc",
+                        "astroCollection": "artikel"
+                      }
+                    }
+                  ],
+                  "classes": [
+                    "artikel-archive__grid"
+                  ]
+                }
+              ]
+            }
+          ],
+          "classes": [
+            "artikel-archive"
+          ]
+        }
+      ],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": [
+            {
+              "selector": ".artikel-archive__grid",
+              "css": "display: grid;\ngrid-template-columns: repeat(auto-fill, minmax(min(18rem, 100%), 1fr));\ngap: var(--content-spacing);"
+            }
+          ]
+        }
+      ]
     },
     "index": {
       "route": "index",
@@ -1444,11 +1647,12 @@
   },
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
+    "src/components/BlogCard.astro": "7a47175ddff0292d",
     "src/components/Footer.astro": "9024d4a4e96767fa",
     "src/components/Header.astro": "1f88f327b59efe59",
     "src/components/Navigation.astro": "d017c6b70f36cd34",
     "src/components/SiterealImage.astro": "5a86e99706fa5e59",
-    "src/components/SiterealRichText.astro": "efd09a97816ec4cc",
+    "src/components/SiterealRichText.astro": "6f3083c2ead1b98d",
     "src/content.config.ts": "5906fc1c1a298b37",
     "src/content/artikel/ein-responsives-grid-mit-sitereal.md": "57930cdf974eaddf",
     "src/content/artikel/klassen-und-design-tokens.md": "73135b3ec573bcee",
@@ -1457,6 +1661,7 @@
     "src/layouts/Base.astro": "5a446e479359991b",
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
     "src/pages/404.astro": "02cccc0c62798c60",
+    "src/pages/artikel.astro": "013bb5a6a890e563",
     "src/pages/artikel/[...artikelEntry].astro": "00d9c571d1337480",
     "src/pages/index.astro": "8d51cf2186d0b639",
     "src/pages/seite-drei.astro": "e1ef17961b96ecfd",
@@ -1464,6 +1669,7 @@
     "src/pages/uebung.astro": "0520c9a6e580f679",
     "src/styles/generated/framework.css": "5f47f30a21d6577f",
     "src/styles/generated/global.css": "47099c2e092a12fc",
+    "src/styles/generated/pages/artikel.css": "3129e48ac2ca2c5e",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/templates/tpl-my368b0j-1.css": "18a11d93e353e27b"
   }
