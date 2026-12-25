@@ -1,0 +1,14 @@
+---
+id: "rv5gj4z2"
+title: "Ein responsives Grid mit sitereal"
+slug: "ein-responsives-grid-mit-sitereal"
+datum: "2026-12-23"
+kurztext: "Mit einem Grid-Container ordnest du Karten nebeneinander an und lässt sie bei schmalem Platz automatisch umbrechen."
+created: "2026-12-25T21:00:54.958Z"
+order: 3000
+draft: true
+---
+
+Der äußere Div wird zum Grid-Container. Seine direkten Kinder werden zu Grid-Elementen und füllen die Zellen in der festgelegten Reihenfolge.
+
+Mit Responsive und einer Min-width kann sitereal die Spaltenzahl an den verfügbaren Platz anpassen. So entsteht ein flexibles Raster ohne eigene Media Query.

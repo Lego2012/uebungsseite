@@ -959,6 +959,38 @@
                     "artikel-entry__content"
                   ],
                   "name": "Inhalt"
+                },
+                {
+                  "id": "h3-my3h3u4o-322363",
+                  "tag": "h3",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Karte 1"
+                },
+                {
+                  "id": "p-my3h3u4o-322364",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "Beispieltext für Karte 1."
+                },
+                {
+                  "id": "h3-my3h5nkg-322365",
+                  "tag": "h3",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Karte 1"
+                },
+                {
+                  "id": "p-my3h5nkg-322366",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "Beispieltext für Karte 1."
                 }
               ]
             }
@@ -1418,11 +1450,14 @@
     "src/components/SiterealImage.astro": "5a86e99706fa5e59",
     "src/components/SiterealRichText.astro": "efd09a97816ec4cc",
     "src/content.config.ts": "5906fc1c1a298b37",
+    "src/content/artikel/ein-responsives-grid-mit-sitereal.md": "57930cdf974eaddf",
+    "src/content/artikel/klassen-und-design-tokens.md": "73135b3ec573bcee",
+    "src/content/artikel/sections-und-container-in-sitereal.md": "e4747fd607f95f5b",
     "src/data/artikel.js": "8ca6d62c9df70a16",
     "src/layouts/Base.astro": "5a446e479359991b",
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
     "src/pages/404.astro": "02cccc0c62798c60",
-    "src/pages/artikel/[...artikelEntry].astro": "2edd046a41821051",
+    "src/pages/artikel/[...artikelEntry].astro": "00d9c571d1337480",
     "src/pages/index.astro": "8d51cf2186d0b639",
     "src/pages/seite-drei.astro": "e1ef17961b96ecfd",
     "src/pages/seite-zwei.astro": "e484cdc9452ea7e2",
