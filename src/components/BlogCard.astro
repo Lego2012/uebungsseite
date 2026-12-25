@@ -9,7 +9,6 @@ interface Props {
 const { src = "/placeholder.svg", heading = "Heading", text = "Text goes here.", datum = "Text goes here." } = Astro.props;
 const HeadingTag: any = heading || "h2";
 const TextTag: any = text || "p";
-const DatumTag: any = datum || "p";
 ---
 <article class="artikel-archive__card" builder-data-element="div">
   <figure builder-data-element="figure">
@@ -17,7 +16,6 @@ const DatumTag: any = datum || "p";
   </figure>
   <HeadingTag class="artikel-archive__titel" builder-data-element="heading">{heading}</HeadingTag>
   <TextTag builder-data-element="text">{text}</TextTag>
-  <DatumTag builder-data-element="text">{datum}</DatumTag>
 </article>
 <style>
   /* BlogCard */
