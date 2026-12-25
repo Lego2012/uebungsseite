@@ -731,6 +731,14 @@
               },
               "text": "{props.kurztext}",
               "name": "Kurztext"
+            },
+            {
+              "id": "slot-my3ilb6j-328568",
+              "tag": "slot",
+              "attrs": {
+                "builder-data-element": "slot"
+              },
+              "children": []
             }
           ],
           "classes": [
@@ -1647,7 +1655,7 @@
   },
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
-    "src/components/BlogCard.astro": "7a47175ddff0292d",
+    "src/components/BlogCard.astro": "51be6fe0758b86a3",
     "src/components/Footer.astro": "9024d4a4e96767fa",
     "src/components/Header.astro": "1f88f327b59efe59",
     "src/components/Navigation.astro": "d017c6b70f36cd34",

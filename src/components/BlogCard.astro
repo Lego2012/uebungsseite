@@ -16,6 +16,7 @@ const { link = "{item.data.title}", content = "{props.datum}", kurztext = "{prop
   </h2>
   <div builder-data-element="rich-text"><SiterealRichText html={content} /></div>
   <p builder-data-element="text">{kurztext}</p>
+  <slot />
 </article>
 <style>
   /* BlogCard */
