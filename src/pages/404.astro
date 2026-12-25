@@ -1,0 +1,20 @@
+---
+import '../styles/generated/reset.css';
+import Base from '../layouts/NotFound.astro';
+import '../styles/generated/framework.css';
+import '../styles/generated/global.css';
+---
+<Base title="Nicht gefunden" noindex siteName="Übungsseite" lang="de">
+  <Fragment slot="head">
+    <link rel="icon" href="/favicon.svg?v=71b5bc0159" type="image/svg+xml" />
+    <meta property="og:locale" content="de_DE" />
+    <meta name="author" content="Übungsseite" />
+  </Fragment>
+  <section builder-data-element="section">
+    <div builder-data-element="container">
+      <h1 builder-data-element="heading">Seite nicht gefunden</h1>
+      <p builder-data-element="text">Die angegebene Adresse wurde nicht gefunden.</p>
+      <a class="btn--primary" builder-data-element="button" href="/uebung">Zur Übungsseite</a>
+    </div>
+  </section>
+</Base>

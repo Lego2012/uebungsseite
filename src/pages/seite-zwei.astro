@@ -1,0 +1,19 @@
+---
+import '../styles/generated/reset.css';
+import Base from '../layouts/Base.astro';
+import '../styles/generated/framework.css';
+import '../styles/generated/global.css';
+---
+<Base title="Seite zwei" siteName="Übungsseite" lang="de">
+  <Fragment slot="head">
+    <link rel="icon" href="/favicon.svg?v=71b5bc0159" type="image/svg+xml" />
+    <meta property="og:locale" content="de_DE" />
+    <meta name="author" content="Übungsseite" />
+  </Fragment>
+  <section class="section" builder-data-element="section">
+    <div class="section__container" builder-data-element="container">
+      <h1 class="section__title" builder-data-element="heading">Dies ist Seite 2</h1>
+      <p class="section__text" builder-data-element="text">Dies ist der Text der Seite 2.</p>
+    </div>
+  </section>
+</Base>

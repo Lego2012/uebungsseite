@@ -1,0 +1,22 @@
+---
+---
+<section class="hero" builder-data-element="section">
+  <div class="hero__container" builder-data-element="container">
+    <h2 class="hero__title" builder-data-element="heading">Dies ist die Überschrift der &#123;title&#125;</h2>
+    <p class="hero__text" builder-data-element="text">Hier steht dann ein längerer Text.</p>
+  </div>
+</section>
+<style>
+  /* HeroComponent */
+  .hero__title {
+    font-size: var(--h1);
+    max-inline-size: 20ch;
+    text-wrap: balance;
+    @media (max-width: 390px) {
+      font-size: var(--h3);
+    }
+    @media (max-width: 768px) {
+      font-size: var(--h2);
+    }
+  }
+</style>

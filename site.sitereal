@@ -371,15 +371,264 @@
     }
   },
   "variables": [],
-  "styles": [],
+  "styles": [
+    {
+      "id": "glob-sheet-my36iahv-2",
+      "name": "Global",
+      "rules": [
+        {
+          "selector": ".uebung-div",
+          "css": "display: flex;\nflex-wrap: wrap;\ngap: var(--space-m);"
+        },
+        {
+          "selector": ".uebung-text",
+          "css": "font-size: var(--text-m);"
+        },
+        {
+          "selector": ".uebungs-heading",
+          "css": "color: var(--primary);"
+        },
+        {
+          "selector": ".btn--outline",
+          "css": "@media (max-width: 390px) {\n  inline-size: 100%;\n}"
+        },
+        {
+          "selector": ".section__title",
+          "css": "color: var(--primary);"
+        },
+        {
+          "selector": ".section",
+          "css": "padding: var(--space-l);"
+        }
+      ]
+    }
+  ],
   "fonts": [],
   "icons": [],
-  "components": [],
+  "components": [
+    {
+      "id": "cmp-my3860i5-1",
+      "name": "Navigation",
+      "root": [
+        {
+          "id": "nav-my3860i5-41967",
+          "tag": "nav",
+          "attrs": {
+            "builder-data-element": "nav",
+            "aria-label": "Main",
+            "data-nav-part": "nav"
+          },
+          "children": [
+            {
+              "id": "button-my3860i5-41968",
+              "tag": "button",
+              "attrs": {
+                "builder-data-element": "nav-toggle",
+                "type": "button",
+                "aria-expanded": "false",
+                "aria-label": "Menu",
+                "data-nav-part": "toggle"
+              },
+              "children": [
+                {
+                  "id": "span-my3860i5-41969",
+                  "tag": "span",
+                  "attrs": {
+                    "builder-data-element": "nav-burger",
+                    "aria-hidden": "true",
+                    "data-nav-part": "burger"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "div-my3860i5-41970",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "nav-scrim",
+                "data-nav-part": "scrim"
+              }
+            },
+            {
+              "id": "div-my3860i5-41971",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "nav-panel",
+                "data-nav-part": "panel"
+              },
+              "children": [
+                {
+                  "id": "ul-my3860i5-41972",
+                  "tag": "ul",
+                  "attrs": {
+                    "builder-data-element": "nav-list",
+                    "data-nav-part": "list"
+                  },
+                  "children": [
+                    {
+                      "id": "li-my3860i5-41973",
+                      "tag": "li",
+                      "attrs": {
+                        "builder-data-element": "nav-item",
+                        "data-nav-part": "item"
+                      },
+                      "children": [
+                        {
+                          "id": "a-my3860i5-41974",
+                          "tag": "a",
+                          "attrs": {
+                            "builder-data-element": "nav-link",
+                            "href": "/uebung",
+                            "data-nav-part": "link"
+                          },
+                          "text": "Übung"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "li-my3860i5-41985",
+                      "tag": "li",
+                      "attrs": {
+                        "builder-data-element": "nav-item",
+                        "data-nav-part": "item"
+                      },
+                      "children": [
+                        {
+                          "id": "a-my3860i5-41986",
+                          "tag": "a",
+                          "attrs": {
+                            "builder-data-element": "nav-link",
+                            "href": "/seite-zwei",
+                            "data-nav-part": "link"
+                          },
+                          "text": "Seite 2"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "li-my38xbop-102184",
+                      "tag": "li",
+                      "attrs": {
+                        "builder-data-element": "nav-item",
+                        "data-nav-part": "item"
+                      },
+                      "children": [
+                        {
+                          "id": "a-my38xbop-102185",
+                          "tag": "a",
+                          "attrs": {
+                            "builder-data-element": "nav-link",
+                            "href": "/seite-drei",
+                            "data-nav-part": "link"
+                          },
+                          "text": "Übung drei"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "shape": "plain",
+      "stylesheets": [
+        {
+          "id": "cmpcss-sheet-my38bhen-1",
+          "name": "Navigation",
+          "rules": []
+        }
+      ]
+    },
+    {
+      "id": "cmp-my3cuafm-2",
+      "name": "Header",
+      "root": [
+        {
+          "id": "header-my3cuafm-233455",
+          "tag": "header",
+          "attrs": {
+            "builder-data-element": "div"
+          },
+          "children": [
+            {
+              "id": "div-my3cuafm-233456",
+              "tag": "div",
+              "component": "cmp-my3860i5-1"
+            }
+          ],
+          "text": "",
+          "classes": [
+            "site-header"
+          ],
+          "name": "SiteHeader"
+        }
+      ],
+      "shape": "plain",
+      "stylesheets": [
+        {
+          "id": "cmpcss-sheet-my3cuafn-5",
+          "name": "Header",
+          "rules": [
+            {
+              "selector": ".site-header",
+              "css": "padding: var(--space-m); background: var(--neutral-100);"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cmp-my3d1c0e-3",
+      "name": "Footer",
+      "root": [
+        {
+          "id": "footer-my3d1c0e-238928",
+          "tag": "footer",
+          "attrs": {
+            "builder-data-element": "div"
+          },
+          "children": [
+            {
+              "id": "p-my3d1c0e-238929",
+              "tag": "p",
+              "attrs": {
+                "builder-data-element": "text"
+              },
+              "text": "Gemeinsamer Footer"
+            }
+          ],
+          "classes": [
+            "site-footer"
+          ]
+        }
+      ],
+      "shape": "plain",
+      "stylesheets": [
+        {
+          "id": "cmpcss-sheet-my3d1c0e-7",
+          "name": "Footer",
+          "rules": [
+            {
+              "selector": ".site-footer",
+              "css": "padding: var(--space-m); background: var(--neutral-100);"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "templates": [
     {
       "id": "tpl-my368b0j-1",
       "name": "Base",
       "root": [
+        {
+          "id": "cmp-my3cuafm-233454",
+          "tag": "div",
+          "component": "cmp-my3cuafm-2"
+        },
         {
           "id": "main-my368b0j-1",
           "tag": "main",
@@ -396,9 +645,20 @@
               }
             }
           ]
+        },
+        {
+          "id": "cmp-my3d1c0e-238927",
+          "tag": "div",
+          "component": "cmp-my3d1c0e-3"
         }
       ],
-      "stylesheets": [],
+      "stylesheets": [
+        {
+          "id": "tpl-sheet-my39lsob-2",
+          "name": "Base",
+          "rules": []
+        }
+      ],
       "applyTo": {
         "all": true
       }
@@ -407,6 +667,11 @@
       "id": "tpl-my368b0j-2",
       "name": "404",
       "root": [
+        {
+          "id": "cmp-my3cxk4d-238926",
+          "tag": "div",
+          "component": "cmp-my3cuafm-2"
+        },
         {
           "id": "main-my368b0j-3",
           "tag": "main",
@@ -423,9 +688,20 @@
               }
             }
           ]
+        },
+        {
+          "id": "cmp-my3d1y3e-244399",
+          "tag": "div",
+          "component": "cmp-my3d1c0e-3"
         }
       ],
-      "stylesheets": [],
+      "stylesheets": [
+        {
+          "id": "tpl-sheet-my3cx9da-6",
+          "name": "404",
+          "rules": []
+        }
+      ],
       "applyTo": {
         "routes": [
           "404"
@@ -436,7 +712,8 @@
   "popups": [],
   "forms": {
     "enabled": true,
-    "forms": []
+    "forms": [],
+    "host": "static"
   },
   "snippets": [],
   "files": "astro",
@@ -450,10 +727,257 @@
     "assets": {}
   },
   "pages": {
-    "index": {
-      "route": "index",
-      "title": "Home",
-      "root": [],
+    "404": {
+      "route": "404",
+      "title": "Nicht gefunden",
+      "root": [
+        {
+          "id": "section-my3cocjt-222512",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-my3cocjt-222513",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "h2-my3cpa22-227983",
+                  "tag": "h1",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Seite nicht gefunden"
+                },
+                {
+                  "id": "p-my3cqzzo-233453",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "Die angegebene Adresse wurde nicht gefunden."
+                },
+                {
+                  "id": "button-my3d48ug-249869",
+                  "tag": "a",
+                  "classes": [
+                    "btn--primary"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "button",
+                    "href": "/uebung",
+                    "data-link-page": "uebung"
+                  },
+                  "text": "Zur Übungsseite"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    },
+    "seite-drei": {
+      "route": "seite-drei",
+      "title": "Übung drei",
+      "root": [
+        {
+          "id": "section-my38wcgw-96712",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-my38wcgw-96713",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "h2-my38wjuo-102183",
+                  "tag": "h1",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Übung drei"
+                },
+                {
+                  "id": "p-my3a2olz-189694",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "Hier liegt der Inhalt dieser Seite."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    },
+    "seite-zwei": {
+      "route": "seite-zwei",
+      "title": "Seite zwei",
+      "root": [
+        {
+          "id": "section-my386x22-47458",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-my386x22-47459",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "h2-my3874aw-52929",
+                  "tag": "h1",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Dies ist Seite 2",
+                  "classes": [
+                    "section__title"
+                  ]
+                },
+                {
+                  "id": "p-my3a6css-200633",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "Dies ist der Text der Seite 2.",
+                  "classes": [
+                    "section__text"
+                  ]
+                }
+              ],
+              "classes": [
+                "section__container"
+              ]
+            }
+          ],
+          "classes": [
+            "section"
+          ]
+        }
+      ],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    },
+    "uebung": {
+      "route": "uebung",
+      "title": "Übung",
+      "root": [
+        {
+          "id": "section-my37abq0-9116",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-my37abq0-9117",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "h2-my37cfmu-14588",
+                  "tag": "h1",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Heading",
+                  "classes": [
+                    "uebungs-heading"
+                  ]
+                },
+                {
+                  "id": "p-my37e1ak-20058",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "Text goes here."
+                },
+                {
+                  "id": "div-my37fdba-25528",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "p-my37fr69-30998",
+                      "tag": "p",
+                      "attrs": {
+                        "builder-data-element": "text"
+                      },
+                      "text": "Erstes Element im Div",
+                      "classes": [
+                        "uebung-text"
+                      ]
+                    },
+                    {
+                      "id": "p-my37gqee-36468",
+                      "tag": "p",
+                      "attrs": {
+                        "builder-data-element": "text"
+                      },
+                      "text": "Zweites Element im Div"
+                    }
+                  ],
+                  "classes": [
+                    "uebung-div"
+                  ]
+                },
+                {
+                  "id": "button-my399kqn-151408",
+                  "tag": "button",
+                  "classes": [
+                    "btn--primary",
+                    "btn--outline"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "button"
+                  },
+                  "text": "Button"
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "stylesheets": [
         {
           "id": "global",
@@ -462,5 +986,22 @@
         }
       ]
     }
+  },
+  "emitted": {
+    "public/scripts/nav.js": "a72c00765ce02ef4",
+    "src/components/Footer.astro": "9024d4a4e96767fa",
+    "src/components/Header.astro": "1f88f327b59efe59",
+    "src/components/Navigation.astro": "ce22b40c815253d0",
+    "src/components/SiterealRichText.astro": "ed5cfa0b91442fef",
+    "src/layouts/Base.astro": "5a446e479359991b",
+    "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
+    "src/pages/404.astro": "c150a65b2231d6e1",
+    "src/pages/seite-drei.astro": "fbb28e41a8529de7",
+    "src/pages/seite-zwei.astro": "14d499855e85e579",
+    "src/pages/uebung.astro": "27cdd67201ec1b00",
+    "src/styles/generated/framework.css": "5f47f30a21d6577f",
+    "src/styles/generated/global.css": "558684bdc72bf5e1",
+    "src/styles/generated/reset.css": "0d701446b73740b0",
+    "src/styles/generated/templates/tpl-my368b0j-1.css": "18a11d93e353e27b"
   }
 }
