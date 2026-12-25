@@ -32,3 +32,7 @@
 .section--alt {
   background: var(--neutral-200);
 }
+
+.card-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, max(12rem, 100% / (3 + 1) + 1px)), 1fr));
+}

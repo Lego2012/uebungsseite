@@ -410,6 +410,10 @@
         {
           "selector": ".section--alt",
           "css": "background: var(--neutral-200);"
+        },
+        {
+          "selector": ".card-grid",
+          "css": "display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, max(12rem, 100% / (3 + 1) + 1px)), 1fr));"
         }
       ]
     }
@@ -972,7 +976,24 @@
                       "attrs": {
                         "builder-data-element": "div"
                       },
-                      "children": []
+                      "children": [
+                        {
+                          "id": "h2-my3ergp8-310047",
+                          "tag": "h3",
+                          "attrs": {
+                            "builder-data-element": "heading"
+                          },
+                          "text": "Karte 1"
+                        },
+                        {
+                          "id": "p-my3es9yr-315517",
+                          "tag": "p",
+                          "attrs": {
+                            "builder-data-element": "text"
+                          },
+                          "text": "Beispieltext für Karte 1."
+                        }
+                      ]
                     },
                     {
                       "id": "div-my3eofmu-304577",
@@ -980,7 +1001,24 @@
                       "attrs": {
                         "builder-data-element": "div"
                       },
-                      "children": []
+                      "children": [
+                        {
+                          "id": "h3-my3et9h7-315520",
+                          "tag": "h3",
+                          "attrs": {
+                            "builder-data-element": "heading"
+                          },
+                          "text": "Karte 2"
+                        },
+                        {
+                          "id": "p-my3et9h7-315521",
+                          "tag": "p",
+                          "attrs": {
+                            "builder-data-element": "text"
+                          },
+                          "text": "Beispieltext für Karte 2."
+                        }
+                      ]
                     },
                     {
                       "id": "div-my3eodyn-304576",
@@ -988,7 +1026,24 @@
                       "attrs": {
                         "builder-data-element": "div"
                       },
-                      "children": []
+                      "children": [
+                        {
+                          "id": "h3-my3etbd8-315522",
+                          "tag": "h3",
+                          "attrs": {
+                            "builder-data-element": "heading"
+                          },
+                          "text": "Karte 3"
+                        },
+                        {
+                          "id": "p-my3etbd8-315523",
+                          "tag": "p",
+                          "attrs": {
+                            "builder-data-element": "text"
+                          },
+                          "text": "Beispieltext für Karte 3."
+                        }
+                      ]
                     }
                   ],
                   "classes": [
@@ -1177,11 +1232,11 @@
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
     "src/pages/404.astro": "02cccc0c62798c60",
     "src/pages/index.astro": "8d51cf2186d0b639",
-    "src/pages/seite-drei.astro": "88f880930a37b09a",
+    "src/pages/seite-drei.astro": "f863057d43cca8c6",
     "src/pages/seite-zwei.astro": "e484cdc9452ea7e2",
     "src/pages/uebung.astro": "0520c9a6e580f679",
     "src/styles/generated/framework.css": "5f47f30a21d6577f",
-    "src/styles/generated/global.css": "9bfeb4337edc6daf",
+    "src/styles/generated/global.css": "315cd2073aa1c5d6",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/templates/tpl-my368b0j-1.css": "18a11d93e353e27b"
   }
