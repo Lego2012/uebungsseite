@@ -678,7 +678,7 @@
               "tag": "img",
               "attrs": {
                 "builder-data-element": "image",
-                "src": "{item.data.titelbild}",
+                "src": "{props.src}",
                 "alt": "",
                 "data-image-widths": "auto",
                 "sizes": "(min-width: 900px) 33vw, 100vw"
@@ -784,6 +784,11 @@
           "type": "text",
           "value": "{item.url}",
           "label": ""
+        },
+        {
+          "name": "src",
+          "type": "media",
+          "value": "{item.data.titelbild}"
         }
       ]
     }
@@ -1662,7 +1667,7 @@
   },
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
-    "src/components/BlogCard.astro": "51be6fe0758b86a3",
+    "src/components/BlogCard.astro": "caf9e09f077378ff",
     "src/components/Footer.astro": "9024d4a4e96767fa",
     "src/components/Header.astro": "1f88f327b59efe59",
     "src/components/Navigation.astro": "d017c6b70f36cd34",
@@ -1671,7 +1676,7 @@
     "src/content.config.ts": "5906fc1c1a298b37",
     "src/content/artikel/ein-responsives-grid-mit-sitereal.md": "9f5efb5e710db6a0",
     "src/content/artikel/klassen-und-design-tokens.md": "afd1972bf953887a",
-    "src/content/artikel/sections-und-container-in-sitereal.md": "4644714ddad00ed2",
+    "src/content/artikel/sections-und-container-in-sitereal.md": "9df6a161086998fe",
     "src/data/artikel.js": "8ca6d62c9df70a16",
     "src/layouts/Base.astro": "5a446e479359991b",
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",

@@ -4,7 +4,7 @@ title: "Sections und Container in sitereal"
 slug: "sections-und-container-in-sitereal"
 datum: "2026-12-25"
 kurztext: "Sections bilden breite Seitenbereiche. Der Container hält den Inhalt darin auf einer gut lesbaren Breite."
-titelbild: "/src/assets/uploads/phil-hearing-8s6VPv9qvtg-unsplash.jpg"
+titelbild: "/src/assets/uploads/phil-hearing-8s6VPv9qvtg-unsplash.webp"
 created: "2026-12-25T20:57:15.224Z"
 order: 1000
 ---
