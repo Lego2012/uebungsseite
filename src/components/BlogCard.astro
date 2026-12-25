@@ -15,7 +15,7 @@ const DatumTag: any = datum || "p";
   <figure builder-data-element="figure">
     <SiterealImage src={src} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} builder-data-element="image" sizes="100vw" alt="" />
   </figure>
-  <HeadingTag builder-data-element="heading">{heading}</HeadingTag>
+  <HeadingTag class="artikel-archive__titel" builder-data-element="heading">{heading}</HeadingTag>
   <TextTag builder-data-element="text">{text}</TextTag>
   <DatumTag builder-data-element="text">{datum}</DatumTag>
 </article>
@@ -31,5 +31,9 @@ const DatumTag: any = datum || "p";
     aspect-ratio: 4 / 3;
     object-fit: cover;
     inline-size: 100%;
+  }
+
+  .artikel-archive__titel {
+    font-size: var(--h4);
   }
 </style>

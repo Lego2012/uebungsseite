@@ -703,7 +703,10 @@
               },
               "text": "{props.heading}",
               "name": "Cardtitel",
-              "tagFrom": "{props.heading}"
+              "tagFrom": "{props.heading}",
+              "classes": [
+                "artikel-archive__titel"
+              ]
             },
             {
               "id": "p-my3kdu2l-348074",
@@ -744,6 +747,10 @@
             {
               "selector": ".artikel-archive__image",
               "css": "aspect-ratio: 4 / 3;\nobject-fit: cover;\ninline-size: 100%;"
+            },
+            {
+              "selector": ".artikel-archive__titel",
+              "css": "font-size: var(--h4);"
             }
           ]
         }
@@ -922,6 +929,77 @@
           "routeStyle": "folder",
           "storage": "astro",
           "archivePage": "artikel"
+        }
+      },
+      {
+        "id": "pages",
+        "name": "Pages",
+        "slug": "pages",
+        "fields": [
+          {
+            "id": "title",
+            "name": "Title",
+            "type": "text",
+            "builtin": true
+          },
+          {
+            "id": "route",
+            "name": "Route",
+            "type": "text",
+            "builtin": true
+          }
+        ],
+        "items": [
+          {
+            "id": "404",
+            "status": "live",
+            "created": "2026-12-25T22:42:02.437Z",
+            "values": {
+              "title": "Nicht gefunden",
+              "route": "404"
+            }
+          },
+          {
+            "id": "index",
+            "status": "live",
+            "created": "2026-12-25T22:42:02.437Z",
+            "values": {
+              "title": "Startseite",
+              "route": "index"
+            }
+          },
+          {
+            "id": "seite-drei",
+            "status": "live",
+            "created": "2026-12-25T22:42:02.437Z",
+            "values": {
+              "title": "Seite drei",
+              "route": "seite-drei"
+            }
+          },
+          {
+            "id": "seite-zwei",
+            "status": "live",
+            "created": "2026-12-25T22:42:02.437Z",
+            "values": {
+              "title": "Seite zwei",
+              "route": "seite-zwei"
+            }
+          },
+          {
+            "id": "uebung",
+            "status": "live",
+            "created": "2026-12-25T22:42:02.437Z",
+            "values": {
+              "title": "Übung",
+              "route": "uebung"
+            }
+          }
+        ],
+        "settings": {
+          "public": false,
+          "queryable": false,
+          "archive": false
         }
       }
     ],
@@ -1204,7 +1282,7 @@
           "rules": [
             {
               "selector": ".artikel-archive__grid",
-              "css": "display: grid;\ngrid-template-columns: repeat(auto-fill, minmax(min(18rem, 100%), 1fr));\ngap: var(--content-spacing);"
+              "css": "display: grid;\ngrid-template-columns: repeat(auto-fill, minmax(min(100%, max(18rem, 100% / (3 + 1) + 1px)), 1fr));\ngap: var(--content-spacing);"
             }
           ]
         }
@@ -1652,7 +1730,7 @@
   },
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
-    "src/components/BlogCard.astro": "f16e1d698f7a8eec",
+    "src/components/BlogCard.astro": "9a9a39397a94221f",
     "src/components/Footer.astro": "9024d4a4e96767fa",
     "src/components/Header.astro": "1f88f327b59efe59",
     "src/components/Navigation.astro": "d017c6b70f36cd34",
@@ -1674,7 +1752,7 @@
     "src/pages/uebung.astro": "0520c9a6e580f679",
     "src/styles/generated/framework.css": "5f47f30a21d6577f",
     "src/styles/generated/global.css": "47099c2e092a12fc",
-    "src/styles/generated/pages/artikel.css": "3129e48ac2ca2c5e",
+    "src/styles/generated/pages/artikel.css": "c01213f35069f81b",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/templates/tpl-my368b0j-1.css": "18a11d93e353e27b"
   }
