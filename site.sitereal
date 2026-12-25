@@ -696,16 +696,25 @@
               ]
             },
             {
-              "id": "h2-my3kdpv9-348073",
-              "tag": "h2",
+              "id": "a-my3lrihk-37830",
+              "tag": "a",
               "attrs": {
-                "builder-data-element": "heading"
+                "builder-data-element": "link",
+                "href": "{props.href}"
               },
-              "text": "{props.heading}",
-              "name": "Cardtitel",
-              "tagFrom": "{props.heading}",
-              "classes": [
-                "artikel-archive__titel"
+              "text": "Link",
+              "children": [
+                {
+                  "id": "h2-my3lky0k-31904",
+                  "tag": "h2",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "",
+                  "classes": [
+                    "artikel-archive__titel"
+                  ]
+                }
               ]
             },
             {
@@ -714,7 +723,7 @@
               "attrs": {
                 "builder-data-element": "text"
               },
-              "text": "{props.text}",
+              "text": "{props.kurztext}",
               "name": "Kurztext",
               "tagFrom": "{props.text}"
             },
@@ -756,24 +765,24 @@
       ],
       "props": [
         {
-          "name": "src",
-          "type": "media",
-          "value": "/placeholder.svg"
+          "name": "href",
+          "type": "url",
+          "value": "{props.href}"
         },
         {
-          "name": "heading",
+          "name": "kurztext",
           "type": "text",
-          "value": "Heading"
-        },
-        {
-          "name": "text",
-          "type": "text",
-          "value": "Text goes here."
+          "value": "{props.kurztext}"
         },
         {
           "name": "datum",
           "type": "text",
-          "value": "Datum"
+          "value": "{props.datum}"
+        },
+        {
+          "name": "src",
+          "type": "media",
+          "value": "{props.src}"
         }
       ]
     }
@@ -1241,8 +1250,8 @@
                           "props": {
                             "link": "",
                             "content": "",
-                            "href": "",
-                            "kurztext": "",
+                            "href": "{item.data.title}",
+                            "kurztext": "{item.data.kurztext}",
                             "src": "{item.data.titelbild}",
                             "heading": "{item.data.title}",
                             "text": "{item.data.kurztext}",
@@ -1729,7 +1738,7 @@
   },
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
-    "src/components/BlogCard.astro": "da84f72a8a89dcdf",
+    "src/components/BlogCard.astro": "0cb38ce6c5ea53b3",
     "src/components/Footer.astro": "9024d4a4e96767fa",
     "src/components/Header.astro": "1f88f327b59efe59",
     "src/components/Navigation.astro": "d017c6b70f36cd34",
@@ -1743,7 +1752,7 @@
     "src/layouts/Base.astro": "5a446e479359991b",
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
     "src/pages/404.astro": "02cccc0c62798c60",
-    "src/pages/artikel.astro": "e6038e6de8643c6f",
+    "src/pages/artikel.astro": "f4d91ad5274ae3c8",
     "src/pages/artikel/[...artikelEntry].astro": "00d9c571d1337480",
     "src/pages/index.astro": "8d51cf2186d0b639",
     "src/pages/seite-drei.astro": "e1ef17961b96ecfd",
