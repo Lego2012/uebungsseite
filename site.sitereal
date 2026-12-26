@@ -1183,7 +1183,7 @@
                                       "attrs": {
                                         "builder-data-element": "heading"
                                       },
-                                      "text": "{item.data.title}Heading",
+                                      "text": "{item.data.title}",
                                       "classes": [
                                         "card__title"
                                       ]
@@ -1722,7 +1722,7 @@
     "src/layouts/Base.astro": "5a446e479359991b",
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
     "src/pages/404.astro": "02cccc0c62798c60",
-    "src/pages/artikel.astro": "36223018f501e5c4",
+    "src/pages/artikel.astro": "a31632ca32ad954c",
     "src/pages/artikel/[...artikelEntry].astro": "00d9c571d1337480",
     "src/pages/index.astro": "8d51cf2186d0b639",
     "src/pages/seite-drei.astro": "e1ef17961b96ecfd",
