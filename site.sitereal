@@ -580,6 +580,27 @@
                           "text": "Übung drei"
                         }
                       ]
+                    },
+                    {
+                      "id": "li-my3oi7rd-5496",
+                      "tag": "li",
+                      "attrs": {
+                        "builder-data-element": "nav-item",
+                        "data-nav-part": "item"
+                      },
+                      "children": [
+                        {
+                          "id": "a-my3oi7rd-5497",
+                          "tag": "a",
+                          "attrs": {
+                            "builder-data-element": "nav-link",
+                            "href": "/artikel",
+                            "data-nav-part": "link",
+                            "data-link-page": "artikel"
+                          },
+                          "text": "Artikel"
+                        }
+                      ]
                     }
                   ]
                 }
@@ -673,112 +694,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "cmp-my3oesvv-1",
-      "name": "CardComponent",
-      "root": [
-        {
-          "id": "div-my3oesvv-5168",
-          "tag": "div",
-          "attrs": {
-            "builder-data-element": "div"
-          },
-          "children": [
-            {
-              "id": "figure-my3oesvv-5169",
-              "tag": "figure",
-              "attrs": {
-                "builder-data-element": "figure"
-              },
-              "children": [
-                {
-                  "id": "img-my3oesvv-5170",
-                  "tag": "img",
-                  "attrs": {
-                    "builder-data-element": "image",
-                    "src": "{item.data.titelbild}",
-                    "alt": "",
-                    "data-image-widths": "auto",
-                    "sizes": "100vw"
-                  },
-                  "classes": [
-                    "card__image"
-                  ]
-                }
-              ],
-              "name": "Image",
-              "classes": []
-            },
-            {
-              "id": "div-my3oesvv-5171",
-              "tag": "div",
-              "attrs": {
-                "builder-data-element": "div"
-              },
-              "children": [
-                {
-                  "id": "a-my3oesvv-5172",
-                  "tag": "a",
-                  "attrs": {
-                    "builder-data-element": "link",
-                    "href": "{item.url}"
-                  },
-                  "children": [
-                    {
-                      "id": "h2-my3oesvv-5173",
-                      "tag": "h2",
-                      "attrs": {
-                        "builder-data-element": "heading"
-                      },
-                      "text": "{item.data.title}",
-                      "classes": [
-                        "card__title"
-                      ]
-                    }
-                  ],
-                  "classes": [
-                    "card__link"
-                  ]
-                },
-                {
-                  "id": "p-my3oesvv-5174",
-                  "tag": "p",
-                  "attrs": {
-                    "builder-data-element": "text"
-                  },
-                  "text": "{item.data.kurztext}",
-                  "name": "Kurztext",
-                  "classes": [
-                    "card__kurztext"
-                  ]
-                },
-                {
-                  "id": "p-my3oesvv-5175",
-                  "tag": "p",
-                  "attrs": {
-                    "builder-data-element": "text"
-                  },
-                  "text": "{item.data.datum}",
-                  "name": "Datum",
-                  "classes": [
-                    "card__datum"
-                  ]
-                }
-              ],
-              "name": "Content",
-              "classes": [
-                "card__content"
-              ]
-            }
-          ],
-          "name": "Card",
-          "classes": [
-            "card"
-          ]
-        }
-      ],
-      "shape": "plain"
     }
   ],
   "templates": [
@@ -1149,38 +1064,6 @@
                     "artikel-entry__content"
                   ],
                   "name": "Inhalt"
-                },
-                {
-                  "id": "h3-my3h3u4o-322363",
-                  "tag": "h3",
-                  "attrs": {
-                    "builder-data-element": "heading"
-                  },
-                  "text": "Karte 1"
-                },
-                {
-                  "id": "p-my3h3u4o-322364",
-                  "tag": "p",
-                  "attrs": {
-                    "builder-data-element": "text"
-                  },
-                  "text": "Beispieltext für Karte 1."
-                },
-                {
-                  "id": "h3-my3h5nkg-322365",
-                  "tag": "h3",
-                  "attrs": {
-                    "builder-data-element": "heading"
-                  },
-                  "text": "Karte 1"
-                },
-                {
-                  "id": "p-my3h5nkg-322366",
-                  "tag": "p",
-                  "attrs": {
-                    "builder-data-element": "text"
-                  },
-                  "text": "Beispieltext für Karte 1."
                 }
               ]
             }
@@ -1815,12 +1698,11 @@
   },
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
-    "src/components/CardComponent.astro": "c54756086b08e371",
     "src/components/Footer.astro": "9024d4a4e96767fa",
     "src/components/Header.astro": "1f88f327b59efe59",
-    "src/components/Navigation.astro": "d017c6b70f36cd34",
+    "src/components/Navigation.astro": "0b002f5a61d3a40b",
     "src/components/SiterealImage.astro": "5a86e99706fa5e59",
-    "src/components/SiterealRichText.astro": "16a3e470036fd41a",
+    "src/components/SiterealRichText.astro": "efd09a97816ec4cc",
     "src/content.config.ts": "24a73a839d7cfe83",
     "src/content/artikel/ein-responsives-grid-mit-sitereal.md": "aded14cb18099862",
     "src/content/artikel/klassen-und-design-tokens.md": "290f03de2d66e2fd",
@@ -1830,7 +1712,7 @@
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
     "src/pages/404.astro": "02cccc0c62798c60",
     "src/pages/artikel.astro": "a31632ca32ad954c",
-    "src/pages/artikel/[...artikelEntry].astro": "00d9c571d1337480",
+    "src/pages/artikel/[...artikelEntry].astro": "2edd046a41821051",
     "src/pages/index.astro": "8d51cf2186d0b639",
     "src/pages/seite-drei.astro": "e1ef17961b96ecfd",
     "src/pages/seite-zwei.astro": "e484cdc9452ea7e2",
