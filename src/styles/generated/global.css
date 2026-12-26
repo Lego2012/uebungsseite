@@ -42,6 +42,7 @@
   padding: var(--space-m);
   border-radius: var(--radius-m);
   transition: transform 160ms ease;
+  box-shadow: 4px 4px 15px #00000040;
   &:hover {
     transform: translateY(-2px);
   }
@@ -96,4 +97,8 @@
 
 .card__text {
   font-size: var(--text-l);
+}
+
+.artikel-entry__image {
+  border-radius: var(--radius-m); box-shadow: 3px 3px 18px 5px #00000040;
 }
