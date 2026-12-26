@@ -38,6 +38,7 @@ import '../../styles/generated/global.css';
       <p builder-data-element="text">{entry.data.kurztext}</p>
       <SiterealImage src={entry.data.titelbild} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={entry?.data?.titelbild_resolution} remoteSrcset={entry?.data?.titelbild_srcset || undefined} remoteWidth={entry?.data?.titelbild_width || undefined} remoteHeight={entry?.data?.titelbild_height || undefined} class="artikel-entry__image" builder-data-element="image" sizes="100vw" alt={entry?.data?.titelbild_alt ?? ''} style={entry?.data?.titelbild_focus ? `object-position: ${entry?.data?.titelbild_focus}` : undefined} />
       <div class="artikel-entry__content" builder-data-element="rich-text"><SiterealRichText html={entry.data.inhalt} render={entry.render} /></div>
+      <a builder-data-element="link" href="/artikel">Alle Artikel</a>
     </div>
   </section>
 </Base>

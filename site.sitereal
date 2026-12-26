@@ -1151,6 +1151,15 @@
                     "artikel-entry__content"
                   ],
                   "name": "Inhalt"
+                },
+                {
+                  "id": "a-my4l3qt0-9754",
+                  "tag": "a",
+                  "attrs": {
+                    "builder-data-element": "link",
+                    "href": "/artikel"
+                  },
+                  "text": "Alle Artikel"
                 }
               ]
             }
@@ -1808,7 +1817,7 @@
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
     "src/pages/404.astro": "8ca2e634158edd87",
     "src/pages/artikel.astro": "a31632ca32ad954c",
-    "src/pages/artikel/[...artikelEntry].astro": "2edd046a41821051",
+    "src/pages/artikel/[...artikelEntry].astro": "97727de29d30c0d9",
     "src/pages/index.astro": "8d51cf2186d0b639",
     "src/pages/seite-drei.astro": "69928885cfa7c0a4",
     "src/pages/seite-zwei.astro": "e484cdc9452ea7e2",
