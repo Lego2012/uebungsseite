@@ -7,6 +7,7 @@ import type { ImageMetadata } from 'astro';
 import C_Navigation from "./Navigation.astro";
 import C_Header from "./Header.astro";
 import C_Footer from "./Footer.astro";
+import C_CTA from "./CTA.astro";
 
 const { html: given = '', render, entry, src, ...rest } = Astro.props;
 /* An entry's body is drawn by Astro — its Markdown, its pictures — and what
@@ -27,7 +28,7 @@ if (src) {
 const html = src ? pictured : entry
   ? (await Astro.slots.render('default')).replace(/<p>\s*(<sitereal-component\b[^>]*><\/sitereal-component>)\s*<\/p>/g, '$1').trim()
   : Body ? '' : given;
-const COMPONENTS: Record<string, (props: any) => any> = { "cmp-my3860i5-1": C_Navigation, "cmp-my3cuafm-2": C_Header, "cmp-my3d1c0e-3": C_Footer };
+const COMPONENTS: Record<string, (props: any) => any> = { "cmp-my3860i5-1": C_Navigation, "cmp-my3cuafm-2": C_Header, "cmp-my3d1c0e-3": C_Footer, "cmp-my4ljxza-1": C_CTA };
 const CONSENT = null;
 const images = import.meta.glob(['../../public/**/*.{jpg,jpeg,png,webp,avif,JPG,JPEG,PNG,WEBP,AVIF}', '../assets/**/*.{jpg,jpeg,png,webp,avif,JPG,JPEG,PNG,WEBP,AVIF}'], { eager: true, import: 'default' }) as Record<string, ImageMetadata>;
 /* the built address of a picture of the site's own the service does not resize */

@@ -20,6 +20,7 @@ export async function getStaticPaths() {
 const { entry } = Astro.props;
 import '../../styles/generated/reset.css';
 import Base from '../../layouts/Base.astro';
+import CTA from '../../components/CTA.astro';
 import SiterealRichText from '../../components/SiterealRichText.astro';
 import SiterealImage from '../../components/SiterealImage.astro';
 import '../../styles/generated/framework.css';
@@ -36,9 +37,10 @@ import '../../styles/generated/global.css';
       <h1 class="artikel-entry__title" builder-data-element="heading">{entry.data.title}</h1>
       <p builder-data-element="text">{entry.data.datum_text}</p>
       <p builder-data-element="text">{entry.data.kurztext}</p>
-      <SiterealImage src={entry.data.titelbild} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={entry?.data?.titelbild_resolution} remoteSrcset={entry?.data?.titelbild_srcset || undefined} remoteWidth={entry?.data?.titelbild_width || undefined} remoteHeight={entry?.data?.titelbild_height || undefined} class="artikel-entry__image" builder-data-element="image" sizes="100vw" alt={entry?.data?.titelbild_alt ?? ''} style={entry?.data?.titelbild_focus ? `object-position: ${entry?.data?.titelbild_focus}` : undefined} />
+      <SiterealImage src={entry.data.titelbild} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={entry?.data?.titelbild_resolution} remoteSrcset={entry?.data?.titelbild_srcset || undefined} remoteWidth={entry?.data?.titelbild_width || undefined} remoteHeight={entry?.data?.titelbild_height || undefined} class="artikel-entry__image" builder-data-element="image" alt={entry.data.titelbild_alt} sizes="100vw" style={entry?.data?.titelbild_focus ? `object-position: ${entry?.data?.titelbild_focus}` : undefined} />
       <div class="artikel-entry__content" builder-data-element="rich-text"><SiterealRichText html={entry.data.inhalt} render={entry.render} /></div>
       <a builder-data-element="link" href="/artikel">Alle Artikel</a>
+      <CTA />
     </div>
   </section>
 </Base>

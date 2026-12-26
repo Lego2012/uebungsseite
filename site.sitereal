@@ -458,6 +458,10 @@
         {
           "selector": ".artikel-entry__image",
           "css": "border-radius: var(--radius-m); box-shadow: 3px 3px 18px 5px #00000040;"
+        },
+        {
+          "selector": ".artikel-entry__title",
+          "css": "@media (max-width: 390px) {\n  font-size: var(--h4);\n}"
         }
       ]
     }
@@ -714,6 +718,93 @@
             {
               "selector": ".site-footer",
               "css": "padding: var(--space-m); background: var(--neutral-100);"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cmp-my4ljxza-1",
+      "name": "CTA",
+      "root": [
+        {
+          "id": "div-my4ljxza-33396",
+          "tag": "div",
+          "attrs": {
+            "builder-data-element": "div"
+          },
+          "children": [
+            {
+              "id": "h2-my4ljxza-33397",
+              "tag": "h2",
+              "attrs": {
+                "builder-data-element": "heading"
+              },
+              "text": "{props.headline}"
+            },
+            {
+              "id": "p-my4ljxza-33398",
+              "tag": "p",
+              "attrs": {
+                "builder-data-element": "text"
+              },
+              "text": "{props.body}"
+            },
+            {
+              "id": "a-my4ljxza-33399",
+              "tag": "a",
+              "attrs": {
+                "builder-data-element": "link",
+                "href": "{props.href}"
+              },
+              "text": "{props.linkText}",
+              "classes": [
+                "btn",
+                "cta__button"
+              ]
+            }
+          ],
+          "name": "CTA",
+          "classes": [
+            "cta"
+          ]
+        }
+      ],
+      "shape": "plain",
+      "props": [
+        {
+          "name": "headline",
+          "type": "text",
+          "value": "Bereit zum Ausprobieren?"
+        },
+        {
+          "name": "body",
+          "type": "text",
+          "value": "Setz das Gelernte direkt in deiner nächsten Seite um."
+        },
+        {
+          "name": "linkText",
+          "type": "text",
+          "value": "Zur Übung"
+        },
+        {
+          "name": "href",
+          "type": "text",
+          "value": "/uebung"
+        }
+      ],
+      "stylesheets": [
+        {
+          "id": "cmpcss-sheet-my4lkm13-1",
+          "name": "CTA",
+          "rules": [
+            {
+              "selector": ".cta",
+              "css": "padding: 2rem; background: var(--neutral-200); border-radius: var(--radius-m);"
+            },
+            {
+              "selector": ".cta__button",
+              "css": "padding: .75rem 1.25rem; background: var(--primary-400); color: var(--white); border-radius: var(--radius-m);"
             }
           ]
         }
@@ -1131,7 +1222,7 @@
                   "attrs": {
                     "builder-data-element": "image",
                     "src": "{entry.data.titelbild}",
-                    "alt": "",
+                    "alt": "{entry.data.titelbild_alt}",
                     "data-image-widths": "auto",
                     "sizes": "100vw"
                   },
@@ -1160,6 +1251,14 @@
                     "href": "/artikel"
                   },
                   "text": "Alle Artikel"
+                },
+                {
+                  "id": "cmp-my4ljxza-33395",
+                  "tag": "div",
+                  "component": "cmp-my4ljxza-1",
+                  "props": {
+                    "body": ""
+                  }
                 }
               ]
             }
@@ -1803,27 +1902,28 @@
   },
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
+    "src/components/CTA.astro": "78e95fed391cd3e4",
     "src/components/Footer.astro": "9024d4a4e96767fa",
     "src/components/Header.astro": "1f88f327b59efe59",
     "src/components/Navigation.astro": "0b002f5a61d3a40b",
     "src/components/SiterealImage.astro": "5a86e99706fa5e59",
-    "src/components/SiterealRichText.astro": "efd09a97816ec4cc",
+    "src/components/SiterealRichText.astro": "9679f923ce57595c",
     "src/content.config.ts": "24a73a839d7cfe83",
-    "src/content/artikel/ein-responsives-grid-mit-sitereal.md": "aded14cb18099862",
-    "src/content/artikel/klassen-und-design-tokens.md": "290f03de2d66e2fd",
-    "src/content/artikel/sections-und-container-in-sitereal.md": "05791a5a9c24487e",
+    "src/content/artikel/ein-responsives-grid-mit-sitereal.md": "57462fc75453f17d",
+    "src/content/artikel/klassen-und-design-tokens.md": "cf8ae3499eaa9e3b",
+    "src/content/artikel/sections-und-container-in-sitereal.md": "6b5cbbdaed4d7e70",
     "src/data/artikel.js": "6374e31659fe2796",
     "src/layouts/Base.astro": "5a446e479359991b",
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
     "src/pages/404.astro": "8ca2e634158edd87",
     "src/pages/artikel.astro": "a31632ca32ad954c",
-    "src/pages/artikel/[...artikelEntry].astro": "97727de29d30c0d9",
+    "src/pages/artikel/[...artikelEntry].astro": "7b13f29f048c61d8",
     "src/pages/index.astro": "8d51cf2186d0b639",
     "src/pages/seite-drei.astro": "69928885cfa7c0a4",
     "src/pages/seite-zwei.astro": "e484cdc9452ea7e2",
     "src/pages/uebung.astro": "0520c9a6e580f679",
     "src/styles/generated/framework.css": "5f47f30a21d6577f",
-    "src/styles/generated/global.css": "406b9ef5fcb66f1d",
+    "src/styles/generated/global.css": "52e40153c3800ccf",
     "src/styles/generated/pages/artikel.css": "c01213f35069f81b",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/templates/tpl-my368b0j-1.css": "18a11d93e353e27b",

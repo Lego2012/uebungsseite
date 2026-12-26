@@ -5,6 +5,7 @@ slug: "klassen-und-design-tokens"
 kurztext: "Klassen bündeln wiederverwendbare Gestaltung. Design-Tokens halten Farben, Abstände und Schriftgrößen zentral."
 titelbild: "/src/assets/uploads/redmond-o-kelly-AHeisH4SsAE-unsplash.webp"
 datum: "22.12.2026"
+titelbild_alt: "Ein Hunde mit Weihnachtsmütze"
 created: "2026-12-25T20:59:37.311Z"
 order: 2000
 ---
