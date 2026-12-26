@@ -3,6 +3,7 @@ import '../styles/generated/reset.css';
 import Base from '../layouts/Base.astro';
 import '../styles/generated/framework.css';
 import '../styles/generated/global.css';
+import '../styles/generated/snippets/snip-my4pq5wf-1.css';
 ---
 <Base title="Seite zwei" siteName="Übungsseite" lang="de">
   <Fragment slot="head">
@@ -14,6 +15,12 @@ import '../styles/generated/global.css';
     <div class="section__container" builder-data-element="container">
       <h1 class="section__title" builder-data-element="heading">Seite 2</h1>
       <p class="section__text" builder-data-element="text">Dies ist der Text der Seite 2.</p>
+    </div>
+  </section>
+  <section class="blueHour" builder-data-element="section">
+    <div builder-data-element="container">
+      <h2 builder-data-element="heading" id="title">HUE Gradients</h2>
+      <p builder-data-element="text" id="text">Die Section hat die Klasse ‘.blueHour' von HUE Gradients, die als Snippet in der App hier liegen.</p>
     </div>
   </section>
 </Base>

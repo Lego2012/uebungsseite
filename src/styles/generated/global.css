@@ -108,3 +108,11 @@
     font-size: var(--h4);
   }
 }
+
+#title {
+  color: var(--white);
+}
+
+#text {
+  color: var(--white);
+}
