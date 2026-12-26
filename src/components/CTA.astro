@@ -11,6 +11,7 @@ const { headline = "Bereit zum Ausprobieren?", body = "Setz das Gelernte direkt 
   <h2 class="cta__title" builder-data-element="heading">{headline}</h2>
   <p builder-data-element="text">{body}</p>
   <a class="btn cta__button" builder-data-element="link" href={href}>{linkText}</a>
+  <slot />
 </div>
 <style>
   /* CTA */

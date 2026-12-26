@@ -765,6 +765,14 @@
                 "btn",
                 "cta__button"
               ]
+            },
+            {
+              "id": "r-slot-d",
+              "tag": "slot",
+              "attrs": {
+                "builder-data-element": "slot"
+              },
+              "children": []
             }
           ],
           "name": "CTA",
@@ -1265,7 +1273,17 @@
                   "component": "cmp-my4ljxza-1",
                   "props": {
                     "body": ""
-                  }
+                  },
+                  "children": [
+                    {
+                      "id": "p-my4modcq-56957",
+                      "tag": "p",
+                      "attrs": {
+                        "builder-data-element": "text"
+                      },
+                      "text": "Eigener Inhalt im Slot"
+                    }
+                  ]
                 },
                 {
                   "id": "cmp-my4mbwu9-39655",
@@ -1920,7 +1938,7 @@
   },
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
-    "src/components/CTA.astro": "dc7444f8690fd6e4",
+    "src/components/CTA.astro": "9dbc93a9249b61d0",
     "src/components/Footer.astro": "9024d4a4e96767fa",
     "src/components/Header.astro": "1f88f327b59efe59",
     "src/components/Navigation.astro": "0b002f5a61d3a40b",
@@ -1935,7 +1953,7 @@
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
     "src/pages/404.astro": "8ca2e634158edd87",
     "src/pages/artikel.astro": "a31632ca32ad954c",
-    "src/pages/artikel/[...artikelEntry].astro": "f315fc604ac464f8",
+    "src/pages/artikel/[...artikelEntry].astro": "f5fa559a05ff1997",
     "src/pages/index.astro": "8d51cf2186d0b639",
     "src/pages/seite-drei.astro": "69928885cfa7c0a4",
     "src/pages/seite-zwei.astro": "e484cdc9452ea7e2",
