@@ -3,6 +3,7 @@ import '../styles/generated/reset.css';
 import Base from '../layouts/NotFound.astro';
 import '../styles/generated/framework.css';
 import '../styles/generated/global.css';
+import '../styles/generated/templates/tpl-my368b0j-2.css';
 ---
 <Base title="Nicht gefunden" noindex siteName="Übungsseite" lang="de">
   <Fragment slot="head">
@@ -11,10 +12,14 @@ import '../styles/generated/global.css';
     <meta name="author" content="Übungsseite" />
   </Fragment>
   <section builder-data-element="section">
-    <div builder-data-element="container">
-      <h1 builder-data-element="heading">Seite nicht gefunden</h1>
-      <p builder-data-element="text">Die angegebene Adresse wurde nicht gefunden.</p>
-      <a class="btn--primary" builder-data-element="button" href="/">Zur Übungsseite</a>
+    <div class="error-page__inner" builder-data-element="container">
+      <p class="error-page__code" builder-data-element="text">404</p>
+      <h1 class="error-page__title" builder-data-element="heading">Seite nicht gefunden</h1>
+      <p class="error-page__text" builder-data-element="text">Die Adresse hat sich möglicherweise geändert, oder die Seite existiert nicht mehr. Versuchen Sie es über die Startseite oder nehmen Sie Kontakt auf.</p>
+      <div class="error-page__actions" builder-data-element="div">
+        <a class="btn--primary error-page__button" builder-data-element="button" href="/">Zurück zur Startseite</a>
+        <a class="btn--primary error-page__button btn--outline" builder-data-element="button" href="/contact">Kontakt zu uns</a>
+      </div>
     </div>
   </section>
 </Base>

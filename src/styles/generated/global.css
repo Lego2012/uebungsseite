@@ -65,3 +65,35 @@
 .card__kurztext {
   margin-bottom: 1rem;
 }
+
+.error-page {
+  justify-content: center;
+  min-block-size: 70vh;
+}
+
+.error-page__inner {
+  inline-size: 100%;
+  max-inline-size: var(--content-width, 1280px);
+  margin-inline: auto;
+  align-items: center;
+  gap: var(--space-m, 1rem);
+  text-align: center;
+}
+
+.error-page__code {
+  font-size: var(--h1, 3.5rem);
+}
+
+.error-page__actions {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-s, .75rem);
+  justify-content: center;
+  margin-block-start: var(--space-s, .75rem);
+}
+
+.card__text {
+  font-size: var(--text-l);
+}

@@ -434,6 +434,26 @@
         {
           "selector": ".card__kurztext",
           "css": "margin-bottom: 1rem;"
+        },
+        {
+          "selector": ".error-page",
+          "css": "justify-content: center;\nmin-block-size: 70vh;"
+        },
+        {
+          "selector": ".error-page__inner",
+          "css": "inline-size: 100%;\nmax-inline-size: var(--content-width, 1280px);\nmargin-inline: auto;\nalign-items: center;\ngap: var(--space-m, 1rem);\ntext-align: center;"
+        },
+        {
+          "selector": ".error-page__code",
+          "css": "font-size: var(--h1, 3.5rem);"
+        },
+        {
+          "selector": ".error-page__actions",
+          "css": "display: flex;\nflex-direction: row;\nflex-wrap: wrap;\nalign-items: center;\ngap: var(--space-s, .75rem);\njustify-content: center;\nmargin-block-start: var(--space-s, .75rem);"
+        },
+        {
+          "selector": ".card__text",
+          "css": "font-size: var(--text-l);"
         }
       ]
     }
@@ -776,7 +796,24 @@
         {
           "id": "tpl-sheet-my3cx9da-6",
           "name": "404",
-          "rules": []
+          "rules": [
+            {
+              "selector": ".error-page-2",
+              "css": "justify-content: center;\nmin-block-size: 70vh;"
+            },
+            {
+              "selector": ".error-page-2__inner",
+              "css": "inline-size: 100%;\nmax-inline-size: var(--content-width, 1280px);\nmargin-inline: auto;\nalign-items: center;\ngap: var(--space-m, 1rem);\ntext-align: center;"
+            },
+            {
+              "selector": ".error-page-2__code",
+              "css": "font-size: var(--h1, 3.5rem);"
+            },
+            {
+              "selector": ".error-page-2__actions",
+              "css": "display: flex;\nflex-direction: row;\nflex-wrap: wrap;\nalign-items: center;\ngap: var(--space-s, .75rem);\njustify-content: center;\nmargin-block-start: var(--space-s, .75rem);"
+            }
+          ]
         }
       ],
       "applyTo": {
@@ -940,41 +977,87 @@
           },
           "children": [
             {
-              "id": "div-my3cocjt-222513",
+              "id": "div-my4k14jv-18370",
               "tag": "div",
               "attrs": {
                 "builder-data-element": "container"
               },
               "children": [
                 {
-                  "id": "h2-my3cpa22-227983",
-                  "tag": "h1",
-                  "attrs": {
-                    "builder-data-element": "heading"
-                  },
-                  "text": "Seite nicht gefunden"
-                },
-                {
-                  "id": "p-my3cqzzo-233453",
+                  "id": "p-my4k14jv-18371",
                   "tag": "p",
                   "attrs": {
                     "builder-data-element": "text"
                   },
-                  "text": "Die angegebene Adresse wurde nicht gefunden."
+                  "text": "404",
+                  "classes": [
+                    "error-page__code"
+                  ]
                 },
                 {
-                  "id": "button-my3d48ug-249869",
-                  "tag": "a",
-                  "classes": [
-                    "btn--primary"
-                  ],
+                  "id": "h1-my4k14jv-18372",
+                  "tag": "h1",
                   "attrs": {
-                    "builder-data-element": "button",
-                    "href": "/",
-                    "data-link-page": "index"
+                    "builder-data-element": "heading"
                   },
-                  "text": "Zur Übungsseite"
+                  "text": "Seite nicht gefunden",
+                  "classes": [
+                    "error-page__title"
+                  ]
+                },
+                {
+                  "id": "p-my4k14jv-18373",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "Die Adresse hat sich möglicherweise geändert, oder die Seite existiert nicht mehr. Versuchen Sie es über die Startseite oder nehmen Sie Kontakt auf.",
+                  "classes": [
+                    "error-page__text"
+                  ]
+                },
+                {
+                  "id": "div-my4k14jv-18374",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "a-my4k14jv-18375",
+                      "tag": "a",
+                      "classes": [
+                        "btn--primary",
+                        "error-page__button"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "button",
+                        "href": "/"
+                      },
+                      "text": "Zurück zur Startseite"
+                    },
+                    {
+                      "id": "a-my4k14jv-18376",
+                      "tag": "a",
+                      "classes": [
+                        "btn--primary",
+                        "error-page__button",
+                        "btn--outline"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "button",
+                        "href": "/contact"
+                      },
+                      "text": "Kontakt zu uns"
+                    }
+                  ],
+                  "classes": [
+                    "error-page__actions"
+                  ]
                 }
+              ],
+              "classes": [
+                "error-page__inner"
               ]
             }
           ]
@@ -1431,7 +1514,10 @@
                             "builder-data-element": "heading"
                           },
                           "text": "Karte 1",
-                          "name": "Titel"
+                          "name": "Titel",
+                          "classes": [
+                            "card__title"
+                          ]
                         },
                         {
                           "id": "p-my3es9yr-315517",
@@ -1441,7 +1527,7 @@
                           },
                           "text": "Beispieltext für Karte 1.",
                           "classes": [
-                            "section__text"
+                            "card__text"
                           ],
                           "name": "Text"
                         }
@@ -1465,7 +1551,10 @@
                             "builder-data-element": "heading"
                           },
                           "text": "Karte 2",
-                          "name": "Titel"
+                          "name": "Titel",
+                          "classes": [
+                            "card__title"
+                          ]
                         },
                         {
                           "id": "p-my3et9h7-315521",
@@ -1475,7 +1564,7 @@
                           },
                           "text": "Beispieltext für Karte 2.",
                           "classes": [
-                            "section__text"
+                            "card__text"
                           ],
                           "name": "Text"
                         }
@@ -1499,7 +1588,10 @@
                             "builder-data-element": "heading"
                           },
                           "text": "Karte 3",
-                          "name": "Titel"
+                          "name": "Titel",
+                          "classes": [
+                            "card__title"
+                          ]
                         },
                         {
                           "id": "p-my3etbd8-315523",
@@ -1509,7 +1601,7 @@
                           },
                           "text": "Beispieltext für Karte 3.",
                           "classes": [
-                            "section__text"
+                            "card__text"
                           ],
                           "name": "Text"
                         }
@@ -1710,17 +1802,18 @@
     "src/data/artikel.js": "6374e31659fe2796",
     "src/layouts/Base.astro": "5a446e479359991b",
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
-    "src/pages/404.astro": "02cccc0c62798c60",
+    "src/pages/404.astro": "8ca2e634158edd87",
     "src/pages/artikel.astro": "a31632ca32ad954c",
     "src/pages/artikel/[...artikelEntry].astro": "2edd046a41821051",
     "src/pages/index.astro": "8d51cf2186d0b639",
-    "src/pages/seite-drei.astro": "e1ef17961b96ecfd",
+    "src/pages/seite-drei.astro": "69928885cfa7c0a4",
     "src/pages/seite-zwei.astro": "e484cdc9452ea7e2",
     "src/pages/uebung.astro": "0520c9a6e580f679",
     "src/styles/generated/framework.css": "5f47f30a21d6577f",
-    "src/styles/generated/global.css": "77ea1641de9b04cf",
+    "src/styles/generated/global.css": "b1fbde8ffd65d9e4",
     "src/styles/generated/pages/artikel.css": "c01213f35069f81b",
     "src/styles/generated/reset.css": "0d701446b73740b0",
-    "src/styles/generated/templates/tpl-my368b0j-1.css": "18a11d93e353e27b"
+    "src/styles/generated/templates/tpl-my368b0j-1.css": "18a11d93e353e27b",
+    "src/styles/generated/templates/tpl-my368b0j-2.css": "adea9a5f91d5cf16"
   }
 }
