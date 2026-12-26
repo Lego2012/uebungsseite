@@ -1,23 +1,15 @@
 ---
 import SiterealImage from '../components/SiterealImage.astro';
-interface Props {
-  kurztext?: string;
-  datum?: string;
-  src?: string;
-  href?: string;
-}
-const { kurztext = "{props.kurztext}", datum = "{props.datum}", src = "{props.src}", href = "#" } = Astro.props;
-const props = { kurztext, datum, src, href };
 ---
-<article class="artikel-archive__card" builder-data-element="div">
-  <figure builder-data-element="figure">
-    <SiterealImage src={props.src} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} builder-data-element="image" sizes="100vw" alt="" />
+<article class="card artikel-archive__card" builder-data-element="div">
+  <figure class="card__img-wrap" builder-data-element="figure">
+    <img class="card__beitragsbild" builder-data-element="image" src="{props.src}" alt="" sizes="100vw" />
   </figure>
-  <h2 class="artikel-archive__titel" builder-data-element="heading">
-    <a builder-data-element="link" href={props.href}>CardLink</a>
-  </h2>
-  <p builder-data-element="text">{props.kurztext}</p>
-  <p builder-data-element="text">{props.datum}</p>
+  <a builder-data-element="link" href="#">
+    <div class="card__cardtitle artikel-archive__titel" builder-data-element="heading"></div>
+  </a>
+  <p class="card__cardtext" builder-data-element="text">&#123;props.kurztext&#125;</p>
+  <p class="card__carddatum" builder-data-element="text">&#123;props.datum&#125;</p>
 </article>
 <style>
   /* BlogCard */
