@@ -740,7 +740,10 @@
               "attrs": {
                 "builder-data-element": "heading"
               },
-              "text": "{props.headline}"
+              "text": "{props.headline}",
+              "classes": [
+                "cta__title"
+              ]
             },
             {
               "id": "p-my4ljxza-33398",
@@ -805,6 +808,10 @@
             {
               "selector": ".cta__button",
               "css": "padding: .75rem 1.25rem; background: var(--primary-400); color: var(--white); border-radius: var(--radius-m);"
+            },
+            {
+              "selector": ".cta__title",
+              "css": "@media (max-width: 390px) {\n  font-size: var(--h4);\n}"
             }
           ]
         }
@@ -1902,7 +1909,7 @@
   },
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
-    "src/components/CTA.astro": "78e95fed391cd3e4",
+    "src/components/CTA.astro": "dc7444f8690fd6e4",
     "src/components/Footer.astro": "9024d4a4e96767fa",
     "src/components/Header.astro": "1f88f327b59efe59",
     "src/components/Navigation.astro": "0b002f5a61d3a40b",
