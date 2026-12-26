@@ -673,6 +673,112 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cmp-my3oesvv-1",
+      "name": "CardComponent",
+      "root": [
+        {
+          "id": "div-my3oesvv-5168",
+          "tag": "div",
+          "attrs": {
+            "builder-data-element": "div"
+          },
+          "children": [
+            {
+              "id": "figure-my3oesvv-5169",
+              "tag": "figure",
+              "attrs": {
+                "builder-data-element": "figure"
+              },
+              "children": [
+                {
+                  "id": "img-my3oesvv-5170",
+                  "tag": "img",
+                  "attrs": {
+                    "builder-data-element": "image",
+                    "src": "{item.data.titelbild}",
+                    "alt": "",
+                    "data-image-widths": "auto",
+                    "sizes": "100vw"
+                  },
+                  "classes": [
+                    "card__image"
+                  ]
+                }
+              ],
+              "name": "Image",
+              "classes": []
+            },
+            {
+              "id": "div-my3oesvv-5171",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "div"
+              },
+              "children": [
+                {
+                  "id": "a-my3oesvv-5172",
+                  "tag": "a",
+                  "attrs": {
+                    "builder-data-element": "link",
+                    "href": "{item.url}"
+                  },
+                  "children": [
+                    {
+                      "id": "h2-my3oesvv-5173",
+                      "tag": "h2",
+                      "attrs": {
+                        "builder-data-element": "heading"
+                      },
+                      "text": "{item.data.title}",
+                      "classes": [
+                        "card__title"
+                      ]
+                    }
+                  ],
+                  "classes": [
+                    "card__link"
+                  ]
+                },
+                {
+                  "id": "p-my3oesvv-5174",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "{item.data.kurztext}",
+                  "name": "Kurztext",
+                  "classes": [
+                    "card__kurztext"
+                  ]
+                },
+                {
+                  "id": "p-my3oesvv-5175",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "{item.data.datum}",
+                  "name": "Datum",
+                  "classes": [
+                    "card__datum"
+                  ]
+                }
+              ],
+              "name": "Content",
+              "classes": [
+                "card__content"
+              ]
+            }
+          ],
+          "name": "Card",
+          "classes": [
+            "card"
+          ]
+        }
+      ],
+      "shape": "plain"
     }
   ],
   "templates": [
@@ -1709,11 +1815,12 @@
   },
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
+    "src/components/CardComponent.astro": "c54756086b08e371",
     "src/components/Footer.astro": "9024d4a4e96767fa",
     "src/components/Header.astro": "1f88f327b59efe59",
     "src/components/Navigation.astro": "d017c6b70f36cd34",
     "src/components/SiterealImage.astro": "5a86e99706fa5e59",
-    "src/components/SiterealRichText.astro": "efd09a97816ec4cc",
+    "src/components/SiterealRichText.astro": "16a3e470036fd41a",
     "src/content.config.ts": "24a73a839d7cfe83",
     "src/content/artikel/ein-responsives-grid-mit-sitereal.md": "aded14cb18099862",
     "src/content/artikel/klassen-und-design-tokens.md": "290f03de2d66e2fd",
