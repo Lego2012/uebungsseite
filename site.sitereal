@@ -16,8 +16,7 @@
       ]
     },
     "seo": {
-      "sitemap": true,
-      "robots": true
+      "sitemap": true
     },
     "folders": {
       "uploads": "src/assets/uploads"
@@ -818,8 +817,7 @@
               "id": "div-my74h2ts-30998",
               "tag": "div",
               "attrs": {
-                "builder-data-element": "div",
-                "id": "cta__content"
+                "builder-data-element": "div"
               },
               "children": [
                 {
@@ -866,7 +864,10 @@
                   "children": []
                 }
               ],
-              "name": "Content"
+              "name": "Content",
+              "classes": [
+                "cta__content"
+              ]
             }
           ],
           "name": "CTA",
@@ -916,12 +917,12 @@
               "css": "@media (max-width: 390px) {\n  font-size: var(--h4);\n}"
             },
             {
-              "selector": "#cta__content",
-              "css": "display: flex;\nflex-wrap: wrap;\nflex-direction: column;"
-            },
-            {
               "selector": ".cta__body",
               "css": "max-inline-size: 30ch;"
+            },
+            {
+              "selector": ".cta__content",
+              "css": "display: flex;\nflex-wrap: wrap;\nflex-direction: column;"
             }
           ]
         }
@@ -1276,7 +1277,7 @@
                       ],
                       "attrs": {
                         "builder-data-element": "button",
-                        "href": "/contact"
+                        "href": "/"
                       },
                       "text": "Kontakt zu uns"
                     }
@@ -1791,7 +1792,7 @@
                           ],
                           "attrs": {
                             "builder-data-element": "button",
-                            "href": "/contact"
+                            "href": "/uebung"
                           },
                           "text": "Get started"
                         },
@@ -1805,7 +1806,7 @@
                           ],
                           "attrs": {
                             "builder-data-element": "button",
-                            "href": "/about"
+                            "href": "/seite-zwei"
                           },
                           "text": "Learn more"
                         }
@@ -2064,7 +2065,9 @@
                           "attrs": {
                             "builder-data-element": "image",
                             "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80",
-                            "alt": "Helles, modernes Arbeitszimmer"
+                            "alt": "Helles, modernes Arbeitszimmer",
+                            "width": "900",
+                            "height": "600"
                           }
                         },
                         {
@@ -2156,7 +2159,9 @@
                           "attrs": {
                             "builder-data-element": "image",
                             "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80",
-                            "alt": "Helles, modernes Arbeitszimmer"
+                            "alt": "Helles, modernes Arbeitszimmer",
+                            "width": "900",
+                            "height": "600"
                           }
                         },
                         {
@@ -2248,7 +2253,9 @@
                           "attrs": {
                             "builder-data-element": "image",
                             "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80",
-                            "alt": "Helles, modernes Arbeitszimmer"
+                            "alt": "Helles, modernes Arbeitszimmer",
+                            "width": "900",
+                            "height": "600"
                           }
                         },
                         {
@@ -2340,7 +2347,7 @@
         }
       ],
       "seo": {
-        "description": "Dies ist eine Übungsseite"
+        "description": "Kartenraster und moderne Designkarten auf Seite drei."
       }
     },
     "seite-zwei": {
@@ -2600,7 +2607,7 @@
         }
       ],
       "seo": {
-        "description": "Dies ist eine Übungsseite"
+        "description": "Komponenten, Slots und individuelle CTA-Texte in der Übungsseite entdecken."
       }
     }
   },
@@ -2608,7 +2615,7 @@
     "public/scripts/motion.js": "3a05f83b46bf6b6d",
     "public/scripts/nav.js": "a72c00765ce02ef4",
     "public/scripts/popup.js": "2379da48cc60077d",
-    "src/components/CTA.astro": "2ce54b8d3d4549bf",
+    "src/components/CTA.astro": "9f6374f3272ee39f",
     "src/components/Footer.astro": "9024d4a4e96767fa",
     "src/components/Header.astro": "1f88f327b59efe59",
     "src/components/Navigation.astro": "0b002f5a61d3a40b",
@@ -2622,13 +2629,13 @@
     "src/data/artikel.js": "6374e31659fe2796",
     "src/layouts/Base.astro": "5a446e479359991b",
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
-    "src/pages/404.astro": "29d55422bae6a680",
+    "src/pages/404.astro": "32e33d991c4d2389",
     "src/pages/artikel.astro": "fcb28a667d79058f",
     "src/pages/artikel/[...artikelEntry].astro": "5503490639c90bc3",
     "src/pages/index.astro": "956b0232871e7e4d",
-    "src/pages/seite-drei.astro": "623a361c88ad9fab",
+    "src/pages/seite-drei.astro": "4a0042e8bf8a30fb",
     "src/pages/seite-zwei.astro": "6942a9dabb577d2a",
-    "src/pages/uebung.astro": "9b5a02ebc9a5b0ca",
+    "src/pages/uebung.astro": "94fdba0e41dd9af8",
     "src/styles/generated/framework.css": "5f47f30a21d6577f",
     "src/styles/generated/global.css": "c70aa6416cb3a49c",
     "src/styles/generated/pages/artikel.css": "4ebe4f255fc1e602",

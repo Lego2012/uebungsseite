@@ -8,7 +8,7 @@ interface Props {
 const { headline = "Bereit zum Ausprobieren?", body = "Setz das Gelernte direkt in deiner nächsten Seite um.", linkText = "Zur Übung", href = "/uebung" } = Astro.props;
 ---
 <div class="cta" builder-data-element="div">
-  <div builder-data-element="div" id="cta__content">
+  <div class="cta__content" builder-data-element="div">
     <h2 class="cta__title" builder-data-element="heading">{headline}</h2>
     <p class="cta__body" builder-data-element="text">{body}</p>
     <a class="btn cta__button" builder-data-element="link" href={href}>{linkText}</a>
@@ -31,13 +31,13 @@ const { headline = "Bereit zum Ausprobieren?", body = "Setz das Gelernte direkt 
     }
   }
 
-  #cta__content {
+  .cta__body {
+    max-inline-size: 30ch;
+  }
+
+  .cta__content {
     display: flex;
     flex-wrap: wrap;
     flex-direction: column;
-  }
-
-  .cta__body {
-    max-inline-size: 30ch;
   }
 </style>
