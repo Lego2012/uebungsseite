@@ -1051,7 +1051,7 @@
         "id": "form-dkatfa",
         "name": "Form",
         "on": true,
-        "post": "endpoint",
+        "post": "external",
         "actions": [
           {
             "id": "fa-7sd9v",
@@ -1065,7 +1065,8 @@
           "trap": "company",
           "minSeconds": 2
         },
-        "after": "clear"
+        "after": "clear",
+        "action": "https://api.web3forms.com/submit"
       }
     ],
     "host": "static"
@@ -1673,6 +1674,16 @@
                   },
                   "children": [
                     {
+                      "id": "input-my7pnd71-31259",
+                      "tag": "input",
+                      "attrs": {
+                        "builder-data-element": "form-input",
+                        "type": "hidden",
+                        "name": "access_key",
+                        "value": "356f22a0-b436-4800-bcd1-e156f7da86ad"
+                      }
+                    },
+                    {
                       "id": "div-my7p3y6h-25545",
                       "tag": "div",
                       "attrs": {
@@ -1708,7 +1719,8 @@
                             "builder-data-element": "form-error",
                             "data-form-part": "error",
                             "id": "f-name-my7p3y6h53-error"
-                          }
+                          },
+                          "text": ""
                         }
                       ]
                     },
@@ -1749,7 +1761,8 @@
                             "builder-data-element": "form-error",
                             "data-form-part": "error",
                             "id": "f-email-my7p3y6h54-error"
-                          }
+                          },
+                          "text": ""
                         }
                       ]
                     },
@@ -1780,7 +1793,8 @@
                             "required": "",
                             "id": "f-message-my7p3y6h55",
                             "aria-describedby": "f-message-my7p3y6h55-error"
-                          }
+                          },
+                          "text": ""
                         },
                         {
                           "id": "span-my7p3y6h-25565",
@@ -1789,7 +1803,8 @@
                             "builder-data-element": "form-error",
                             "data-form-part": "error",
                             "id": "f-message-my7p3y6h55-error"
-                          }
+                          },
+                          "text": ""
                         }
                       ]
                     },
@@ -1831,7 +1846,8 @@
                         "data-form-part": "note",
                         "role": "status",
                         "aria-live": "polite"
-                      }
+                      },
+                      "text": ""
                     },
                     {
                       "id": "button-my7p3y6h-25570",
@@ -2993,7 +3009,7 @@
     "src/pages/404.astro": "8e700acc24023723",
     "src/pages/artikel.astro": "c71b2e8e3713b1ea",
     "src/pages/artikel/[...artikelEntry].astro": "01eee8e84d8efe8c",
-    "src/pages/contact.astro": "0d143ee8e6d2c9ec",
+    "src/pages/contact.astro": "ed8094702d2e20ab",
     "src/pages/error.astro": "b0be401d77da7dd2",
     "src/pages/index.astro": "d5f527c0b7aae115",
     "src/pages/seite-drei.astro": "49f333d86b365426",
