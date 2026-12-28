@@ -10,7 +10,7 @@ import { entries as artikelEntriesData } from "../data/artikel.js";
 let artikelEntries: Record<string, any>[] = artikelEntriesData;
 artikelEntries = artikelEntries.slice().sort((a, b) => 1 * ((x, y) => typeof x === 'number' && typeof y === 'number' ? x - y : ((x) => x instanceof Date ? x.toISOString() : String(x ?? ''))(x).localeCompare(((x) => x instanceof Date ? x.toISOString() : String(x ?? ''))(y)))((a.data?.title ?? a.title), (b.data?.title ?? b.title)));
 ---
-<Base title="Artikel" description="Diese Seite fasst alle Artikel in einer Übersicht zusammen" siteName="Übungsseite" lang="de">
+<Base title="Artikel" description="Diese Seite fasst alle Artikel in einer Übersicht zusammen" siteName="Übungsseite" canonical="https://sitereal.merkel-lab.de/artikel" lang="de">
   <Fragment slot="head">
     <link rel="icon" href="/favicon.svg?v=71b5bc0159" type="image/svg+xml" />
     <meta property="og:locale" content="de_DE" />

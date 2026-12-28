@@ -16,7 +16,8 @@
       ]
     },
     "seo": {
-      "sitemap": true
+      "sitemap": true,
+      "robots": true
     },
     "folders": {
       "uploads": "src/assets/uploads"
@@ -27,7 +28,9 @@
         "host": false
       },
       "how": "git"
-    }
+    },
+    "description": "Ich habe meine ersten Erfahrungen mit sitereal gemacht",
+    "url": "https://sitereal.merkel-lab.de/"
   },
   "addons": {},
   "framework": {
@@ -2629,13 +2632,13 @@
     "src/data/artikel.js": "6374e31659fe2796",
     "src/layouts/Base.astro": "5a446e479359991b",
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
-    "src/pages/404.astro": "32e33d991c4d2389",
-    "src/pages/artikel.astro": "fcb28a667d79058f",
-    "src/pages/artikel/[...artikelEntry].astro": "5503490639c90bc3",
-    "src/pages/index.astro": "956b0232871e7e4d",
-    "src/pages/seite-drei.astro": "4a0042e8bf8a30fb",
-    "src/pages/seite-zwei.astro": "6942a9dabb577d2a",
-    "src/pages/uebung.astro": "94fdba0e41dd9af8",
+    "src/pages/404.astro": "50a4f2076483f078",
+    "src/pages/artikel.astro": "c71b2e8e3713b1ea",
+    "src/pages/artikel/[...artikelEntry].astro": "01eee8e84d8efe8c",
+    "src/pages/index.astro": "d5f527c0b7aae115",
+    "src/pages/seite-drei.astro": "49f333d86b365426",
+    "src/pages/seite-zwei.astro": "29d61cca506672b7",
+    "src/pages/uebung.astro": "ffdf20e02fb0ad81",
     "src/styles/generated/framework.css": "5f47f30a21d6577f",
     "src/styles/generated/global.css": "c70aa6416cb3a49c",
     "src/styles/generated/pages/artikel.css": "4ebe4f255fc1e602",
