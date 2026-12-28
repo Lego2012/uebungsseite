@@ -424,12 +424,24 @@
           "css": "&:focus-visible {\n  outline: 2px solid var(--primary);\n  outline-offset: 3px;\n}"
         },
         {
-          "selector": ".card__title",
-          "css": "font-size: var(--text-l); margin-bottom: 1rem;"
+          "selector": ".card--modern__title",
+          "css": "margin: 0 0 10px;\ncolor: #182033;\nfont-size: 1.4rem;\nline-height: 1.25;"
         },
         {
-          "selector": ".card__content",
-          "css": "margin-top: 2rem;"
+          "selector": ".card--modern__title--copy",
+          "css": "margin: 0 0 10px;\ncolor: #182033;\nfont-size: 1.4rem;\nline-height: 1.25;"
+        },
+        {
+          "selector": ".card--modern__title--copy-2",
+          "css": "margin: 0 0 10px;\ncolor: #182033;\nfont-size: 1.4rem;\nline-height: 1.25;"
+        },
+        {
+          "selector": ".card__title",
+          "css": "margin: 0 0 10px;\ncolor: #182033;\nfont-size: 1.4rem;\nline-height: 1.25;"
+        },
+        {
+          "selector": ".card--modern__content",
+          "css": "padding: 24px;"
         },
         {
           "selector": ".card__kurztext",
@@ -452,8 +464,12 @@
           "css": "display: flex;\nflex-direction: row;\nflex-wrap: wrap;\nalign-items: center;\ngap: var(--space-s, .75rem);\njustify-content: center;\nmargin-block-start: var(--space-s, .75rem);"
         },
         {
+          "selector": ".card--modern__text",
+          "css": "margin: 0 0 20px;\ncolor: #667085;\nline-height: 1.6;"
+        },
+        {
           "selector": ".card__text",
-          "css": "font-size: var(--text-l);"
+          "css": "margin: 0 0 20px;\ncolor: #667085;\nline-height: 1.6;"
         },
         {
           "selector": ".artikel-entry__image",
@@ -474,6 +490,30 @@
         {
           "selector": "#cta__icon",
           "css": "inline-size: 10rem; block-size: 10rem;"
+        },
+        {
+          "selector": ".card--modern",
+          "css": "max-width: 380px;\noverflow: hidden;\nborder: 1px solid #e8eaf0;\nborder-radius: 20px;\nbackground: #fff;\nbox-shadow: 0 8px 28px rgb(23 35 61 / 8%);\ntransition: transform 180ms ease, box-shadow 180ms ease;\n@media (prefers-reduced-motion: reduce) {\n  .card--modern {\n    transition: none;\n  }\n}"
+        },
+        {
+          "selector": ".card--modern:hover",
+          "css": "transform: translateY(-4px);\nbox-shadow: 0 16px 40px rgb(23 35 61 / 14%);"
+        },
+        {
+          "selector": ".card--modern__image",
+          "css": "display: block;\nwidth: 100%;\naspect-ratio: 16 / 10;\nobject-fit: cover;"
+        },
+        {
+          "selector": ".card--modern__label",
+          "css": "display: inline-block;\nmargin-bottom: 12px;\ncolor: #5b5bd6;\nfont-size: 0.75rem;\nfont-weight: 700;\nletter-spacing: 0.08em;\ntext-transform: uppercase;"
+        },
+        {
+          "selector": ".card--modern__link",
+          "css": "color: #4f46e5;\nfont-weight: 650;\ntext-decoration: none;"
+        },
+        {
+          "selector": ".card--modern__link:hover",
+          "css": "text-decoration: underline;"
         }
       ]
     }
@@ -1423,7 +1463,7 @@
                                     "sizes": "100vw"
                                   },
                                   "classes": [
-                                    "card__image"
+                                    "card--modern__image"
                                   ]
                                 }
                               ],
@@ -1453,7 +1493,7 @@
                                       },
                                       "text": "{item.data.title}",
                                       "classes": [
-                                        "card__title"
+                                        "card--modern__title"
                                       ]
                                     }
                                   ],
@@ -1488,7 +1528,7 @@
                               ],
                               "name": "Content",
                               "classes": [
-                                "card__content"
+                                "card--modern__content"
                               ]
                             }
                           ],
@@ -1821,6 +1861,141 @@
           "classes": [
             "section--alt"
           ]
+        },
+        {
+          "id": "section-my78f7gx-9116",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-my78f7gx-9117",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "h2-my78fyc8-14589",
+                  "tag": "h2",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Modernes Card HTML und CSS"
+                },
+                {
+                  "id": "p-my78g14l-14590",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "Siehe ChatGPT https://chatgpt.com/s/cx_6b3255f9ca448191be452985270caaca"
+                },
+                {
+                  "id": "div-my78ih2g-20219",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "article-my78inzd-20220",
+                      "tag": "article",
+                      "classes": [
+                        "card--modern"
+                      ],
+                      "children": [
+                        {
+                          "id": "img-my78inzd-20221",
+                          "tag": "img",
+                          "classes": [
+                            "card--modern__image"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "image",
+                            "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80",
+                            "alt": "Helles, modernes Arbeitszimmer"
+                          }
+                        },
+                        {
+                          "id": "div-my78inzd-20222",
+                          "tag": "div",
+                          "classes": [
+                            "card--modern__content"
+                          ],
+                          "children": [
+                            {
+                              "id": "span-my78inzd-20223",
+                              "tag": "span",
+                              "classes": [
+                                "card--modern__label"
+                              ],
+                              "text": "Design",
+                              "attrs": {
+                                "builder-data-element": "span"
+                              }
+                            },
+                            {
+                              "id": "h2-my78inzd-20224",
+                              "tag": "h2",
+                              "classes": [
+                                "card--modern__title"
+                              ],
+                              "text": "Ein klarer Raum für gute Ideen",
+                              "attrs": {
+                                "builder-data-element": "heading"
+                              }
+                            },
+                            {
+                              "id": "p-my78inzd-20225",
+                              "tag": "p",
+                              "classes": [
+                                "card--modern__text"
+                              ],
+                              "text": "Reduziertes Design und durchdachte Details schaffen Platz für das Wesentliche.",
+                              "attrs": {
+                                "builder-data-element": "text"
+                              }
+                            },
+                            {
+                              "id": "a-my78inzd-20226",
+                              "tag": "a",
+                              "classes": [
+                                "card--modern__link"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "link",
+                                "href": "#"
+                              },
+                              "text": "Mehr erfahren ",
+                              "children": [
+                                {
+                                  "id": "span-my78inzd-20227",
+                                  "tag": "span",
+                                  "attrs": {
+                                    "builder-data-element": "span",
+                                    "aria-hidden": "true"
+                                  },
+                                  "text": "→"
+                                }
+                              ]
+                            }
+                          ],
+                          "attrs": {
+                            "builder-data-element": "div"
+                          }
+                        }
+                      ],
+                      "attrs": {
+                        "builder-data-element": "div"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "stylesheets": [
@@ -2105,14 +2280,14 @@
     "src/layouts/Base.astro": "5a446e479359991b",
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
     "src/pages/404.astro": "29d55422bae6a680",
-    "src/pages/artikel.astro": "b14145921b9e6b85",
+    "src/pages/artikel.astro": "33f2b05378d85f99",
     "src/pages/artikel/[...artikelEntry].astro": "5503490639c90bc3",
     "src/pages/index.astro": "a1133845ba516c57",
-    "src/pages/seite-drei.astro": "95c884229bc7a74c",
+    "src/pages/seite-drei.astro": "b57c69e92233ac75",
     "src/pages/seite-zwei.astro": "9ba2aa66d89e30b8",
     "src/pages/uebung.astro": "5a16004c684ea175",
     "src/styles/generated/framework.css": "5f47f30a21d6577f",
-    "src/styles/generated/global.css": "f1ae1282bc4a5ac2",
+    "src/styles/generated/global.css": "d26f2fb673cfa51c",
     "src/styles/generated/pages/artikel.css": "4ebe4f255fc1e602",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/snippets/snip-my4pq5wf-1.css": "091955c9ed324241",

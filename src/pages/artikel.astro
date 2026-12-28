@@ -23,11 +23,11 @@ artikelEntries = artikelEntries.slice().sort((a, b) => 1 * ((x, y) => typeof x =
         {artikelEntries.map((item) => (
           <div class="card" builder-data-element="div">
             <figure builder-data-element="figure">
-              <SiterealImage src={item.data.titelbild} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={item?.data?.titelbild_resolution} remoteSrcset={item?.data?.titelbild_srcset || undefined} remoteWidth={item?.data?.titelbild_width || undefined} remoteHeight={item?.data?.titelbild_height || undefined} class="card__image" builder-data-element="image" sizes="100vw" alt={item?.data?.titelbild_alt ?? ''} style={item?.data?.titelbild_focus ? `object-position: ${item?.data?.titelbild_focus}` : undefined} />
+              <SiterealImage src={item.data.titelbild} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={item?.data?.titelbild_resolution} remoteSrcset={item?.data?.titelbild_srcset || undefined} remoteWidth={item?.data?.titelbild_width || undefined} remoteHeight={item?.data?.titelbild_height || undefined} class="card--modern__image" builder-data-element="image" sizes="100vw" alt={item?.data?.titelbild_alt ?? ''} style={item?.data?.titelbild_focus ? `object-position: ${item?.data?.titelbild_focus}` : undefined} />
             </figure>
-            <div class="card__content" builder-data-element="div">
+            <div class="card--modern__content" builder-data-element="div">
               <a class="card__link" builder-data-element="link" href={item.url}>
-                <h2 class="card__title" builder-data-element="heading">{item.data.title}</h2>
+                <h2 class="card--modern__title" builder-data-element="heading">{item.data.title}</h2>
               </a>
               <p class="card__kurztext" builder-data-element="text">{item.data.kurztext}</p>
               <p class="card__datum" builder-data-element="text">{item.data.datum}</p>
