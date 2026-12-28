@@ -1,0 +1,15 @@
+---
+import SiterealImage from '../components/SiterealImage.astro';
+---
+<div class="card" builder-data-element="div">
+  <figure builder-data-element="figure">
+    <img class="card--modern__image" builder-data-element="image" src="{item.data.titelbild}" alt="" sizes="100vw" />
+  </figure>
+  <div class="card--modern__content" builder-data-element="div">
+    <a class="card__link" builder-data-element="link" href="{item.url}">
+      <h2 class="card--modern__title" builder-data-element="heading">&#123;item.data.title&#125;</h2>
+    </a>
+    <p class="card__kurztext" builder-data-element="text">&#123;item.data.kurztext&#125;</p>
+    <p class="card__datum" builder-data-element="text">&#123;item.data.datum&#125;</p>
+  </div>
+</div>

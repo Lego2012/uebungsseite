@@ -1,0 +1,17 @@
+{
+  "name": "uebungsseite",
+  "type": "module",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "start": "npm run build && npm run deploy",
+    "dev": "astro dev",
+    "build": "astro build",
+    "deploy": "rsync -avzu --progress dist/ ssh-w02277f4@w02277f4.kasserver.com:/www/htdocs/w02277f4/MEINE_URL/",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "astro": "^7.4.2"
+  }
+}

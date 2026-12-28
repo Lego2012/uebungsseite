@@ -1,0 +1,13 @@
+---
+interface Props {
+  link?: string;
+}
+const { link = "" } = Astro.props;
+---
+<div class="card--modern__content" builder-data-element="div">
+  <a class="card__link" builder-data-element="link" href={link}>
+    <h2 class="card--modern__title" builder-data-element="heading"></h2>
+  </a>
+  <p class="card__kurztext" builder-data-element="text"></p>
+  <p class="card__datum" builder-data-element="text"></p>
+</div>

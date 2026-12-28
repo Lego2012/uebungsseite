@@ -1,0 +1,26 @@
+---
+import '../styles/generated/reset.css';
+import Base from '../layouts/NotFound.astro';
+import '../styles/generated/framework.css';
+import '../styles/generated/global.css';
+import '../styles/generated/templates/tpl-my368b0j-2.css';
+import '../styles/generated/snippets/snip-my4pq5wf-1.css';
+---
+<Base title="Nicht gefunden" description="Ich habe meine ersten Erfahrungen mit sitereal gemacht" noindex siteName="Übungsseite" canonical="https://MEINE_URL/404" lang="de">
+  <Fragment slot="head">
+    <link rel="icon" href="/favicon.svg?v=71b5bc0159" type="image/svg+xml" />
+    <meta property="og:locale" content="de_DE" />
+    <meta name="author" content="Übungsseite" />
+  </Fragment>
+  <section builder-data-element="section">
+    <div class="error-page__inner" builder-data-element="container">
+      <p class="error-page__code" builder-data-element="text">404</p>
+      <h1 class="error-page__title" builder-data-element="heading">Seite nicht gefunden</h1>
+      <p class="error-page__text" builder-data-element="text">Die Adresse hat sich möglicherweise geändert, oder die Seite existiert nicht mehr. Versuchen Sie es über die Startseite oder nehmen Sie Kontakt auf.</p>
+      <div class="error-page__actions" builder-data-element="div">
+        <a class="btn--primary error-page__button" builder-data-element="button" href="/">Zurück zur Startseite</a>
+        <a class="btn--primary error-page__button btn--outline" builder-data-element="button" href="/contact">Kontakt zu uns</a>
+      </div>
+    </div>
+  </section>
+</Base>

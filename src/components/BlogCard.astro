@@ -1,0 +1,31 @@
+---
+import SiterealImage from '../components/SiterealImage.astro';
+---
+<article class="card artikel-archive__card" builder-data-element="div">
+  <figure class="card__img-wrap" builder-data-element="figure">
+    <img class="card__beitragsbild" builder-data-element="image" src="{props.src}" alt="" sizes="100vw" />
+  </figure>
+  <a builder-data-element="link" href="#">
+    <div class="card__cardtitle artikel-archive__titel" builder-data-element="heading"></div>
+  </a>
+  <p class="card__cardtext" builder-data-element="text">&#123;props.kurztext&#125;</p>
+  <p class="card__carddatum" builder-data-element="text">&#123;props.datum&#125;</p>
+</article>
+<style>
+  /* BlogCard */
+  .artikel-archive__card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs, 0.75rem);
+  }
+
+  .artikel-archive__image {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    inline-size: 100%;
+  }
+
+  .artikel-archive__titel {
+    font-size: var(--h4);
+  }
+</style>
