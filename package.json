@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "deploy": "npm run build && rsync -avz --delete dist/ ssh-w0123456@kasserver.com:/www/htdocs/w0123456/sitereal.merkel-lab.de/",
+    "deploy": "npm run build && rsync -avz --delete dist/ ssh ssh-w0123456@kasserver.com:/www/htdocs/w0123456/sitereal.merkel-lab.de/",
     "preview": "astro preview",
     "astro": "astro"
   },
