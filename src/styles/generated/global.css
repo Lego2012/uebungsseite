@@ -202,3 +202,40 @@
 #moderne-card-div {
   display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, max(12rem, 100% / (3 + 1) + 1px)), 1fr));
 }
+
+.hero__inner {
+  inline-size: 100%;
+  max-inline-size: var(--content-width, 1280px);
+  margin-inline: auto;
+}
+
+.hero {
+  padding-block: var(--section-space-l, 4.5rem);
+}
+
+.hero__head {
+  display: grid;
+  gap: var(--space-s, .75rem);
+  max-inline-size: 48rem;
+  justify-items: center;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.hero__tagline {
+  font-size: var(--text-s, .875rem);
+}
+
+.hero__lead {
+  font-size: var(--text-l, 1.25rem);
+}
+
+.hero__actions {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-s, .75rem);
+  justify-content: center;
+  margin-block-start: var(--space-xs, .5rem);
+}

@@ -518,6 +518,30 @@
         {
           "selector": "#moderne-card-div",
           "css": "display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, max(12rem, 100% / (3 + 1) + 1px)), 1fr));"
+        },
+        {
+          "selector": ".hero__inner",
+          "css": "inline-size: 100%;\nmax-inline-size: var(--content-width, 1280px);\nmargin-inline: auto;"
+        },
+        {
+          "selector": ".hero",
+          "css": "padding-block: var(--section-space-l, 4.5rem);"
+        },
+        {
+          "selector": ".hero__head",
+          "css": "display: grid;\ngap: var(--space-s, .75rem);\nmax-inline-size: 48rem;\njustify-items: center;\nmargin-inline: auto;\ntext-align: center;"
+        },
+        {
+          "selector": ".hero__tagline",
+          "css": "font-size: var(--text-s, .875rem);"
+        },
+        {
+          "selector": ".hero__lead",
+          "css": "font-size: var(--text-l, 1.25rem);"
+        },
+        {
+          "selector": ".hero__actions",
+          "css": "display: flex;\nflex-direction: row;\nflex-wrap: wrap;\nalign-items: center;\ngap: var(--space-s, .75rem);\njustify-content: center;\nmargin-block-start: var(--space-xs, .5rem);"
         }
       ]
     }
@@ -1688,6 +1712,115 @@
       "title": "Seite drei",
       "root": [
         {
+          "id": "section-my7fbvbt-9125",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-my7fbvbt-9126",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "div-my7fbvbt-9127",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "p-my7fbvbt-9128",
+                      "tag": "p",
+                      "attrs": {
+                        "builder-data-element": "text"
+                      },
+                      "text": "Tagline",
+                      "classes": [
+                        "hero__tagline"
+                      ]
+                    },
+                    {
+                      "id": "h1-my7fbvbt-9129",
+                      "tag": "h1",
+                      "attrs": {
+                        "builder-data-element": "heading"
+                      },
+                      "text": "Headline that says what you do and for whom",
+                      "classes": [
+                        "hero__title"
+                      ]
+                    },
+                    {
+                      "id": "p-my7fbvbt-9130",
+                      "tag": "p",
+                      "attrs": {
+                        "builder-data-element": "text"
+                      },
+                      "text": "One or two sentences that make the promise concrete: what the visitor gets, and what changes for them.",
+                      "classes": [
+                        "hero__lead"
+                      ]
+                    },
+                    {
+                      "id": "div-my7fbvbt-9131",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "a-my7fbvbt-9132",
+                          "tag": "a",
+                          "classes": [
+                            "btn--primary",
+                            "hero__button"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "button",
+                            "href": "/contact"
+                          },
+                          "text": "Get started"
+                        },
+                        {
+                          "id": "a-my7fbvbt-9133",
+                          "tag": "a",
+                          "classes": [
+                            "btn--primary",
+                            "hero__button",
+                            "btn--outline"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "button",
+                            "href": "/about"
+                          },
+                          "text": "Learn more"
+                        }
+                      ],
+                      "classes": [
+                        "hero__actions"
+                      ]
+                    }
+                  ],
+                  "classes": [
+                    "hero__head"
+                  ]
+                }
+              ],
+              "classes": [
+                "hero__inner"
+              ]
+            }
+          ],
+          "classes": [
+            "hero"
+          ],
+          "name": "Hero"
+        },
+        {
           "id": "section-my38wcgw-96712",
           "tag": "section",
           "attrs": {
@@ -1864,7 +1997,8 @@
           ],
           "classes": [
             "section--alt"
-          ]
+          ],
+          "name": "Cards"
         },
         {
           "id": "section-my78f7gx-9116",
@@ -2184,7 +2318,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "name": "Modern Cards"
         }
       ],
       "stylesheets": [
@@ -2472,11 +2607,11 @@
     "src/pages/artikel.astro": "33f2b05378d85f99",
     "src/pages/artikel/[...artikelEntry].astro": "5503490639c90bc3",
     "src/pages/index.astro": "a1133845ba516c57",
-    "src/pages/seite-drei.astro": "f1a56ced2b8fd94e",
+    "src/pages/seite-drei.astro": "bcd7b426e6cb518e",
     "src/pages/seite-zwei.astro": "9ba2aa66d89e30b8",
     "src/pages/uebung.astro": "5a16004c684ea175",
     "src/styles/generated/framework.css": "5f47f30a21d6577f",
-    "src/styles/generated/global.css": "2ce6ada4c152807a",
+    "src/styles/generated/global.css": "fdba5ad51fb28ed6",
     "src/styles/generated/pages/artikel.css": "4ebe4f255fc1e602",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/snippets/snip-my4pq5wf-1.css": "091955c9ed324241",
