@@ -1890,7 +1890,7 @@
                   "attrs": {
                     "builder-data-element": "text"
                   },
-                  "html": "Siehe ChatGPT <a href=\"https://chatgpt.com/s/cx_6b3255f9ca448191be452985270caaca\">ChatGPT</a>"
+                  "text": "Siehe ChatGPT."
                 },
                 {
                   "id": "div-my78ih2g-20219",
@@ -2283,7 +2283,7 @@
     "src/pages/artikel.astro": "33f2b05378d85f99",
     "src/pages/artikel/[...artikelEntry].astro": "5503490639c90bc3",
     "src/pages/index.astro": "a1133845ba516c57",
-    "src/pages/seite-drei.astro": "6b964794fbbb2b67",
+    "src/pages/seite-drei.astro": "b7020469af0c6643",
     "src/pages/seite-zwei.astro": "9ba2aa66d89e30b8",
     "src/pages/uebung.astro": "5a16004c684ea175",
     "src/styles/generated/framework.css": "5f47f30a21d6577f",
