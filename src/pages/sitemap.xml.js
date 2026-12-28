@@ -9,6 +9,8 @@ const ORIGIN = "https://sitereal.merkel-lab.de";
 const PAGES = [
   { loc: "https://sitereal.merkel-lab.de/", priority: "1.0" },
   { loc: "https://sitereal.merkel-lab.de/artikel", priority: "0.7" },
+  { loc: "https://sitereal.merkel-lab.de/contact", priority: "0.7" },
+  { loc: "https://sitereal.merkel-lab.de/error", priority: "0.7" },
   { loc: "https://sitereal.merkel-lab.de/seite-drei", priority: "0.7" },
   { loc: "https://sitereal.merkel-lab.de/seite-zwei", priority: "0.7" },
   { loc: "https://sitereal.merkel-lab.de/uebung", priority: "0.7" },

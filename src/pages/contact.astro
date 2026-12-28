@@ -1,0 +1,45 @@
+---
+import '../styles/generated/reset.css';
+import Base from '../layouts/Base.astro';
+import '../styles/generated/framework.css';
+import '../styles/generated/global.css';
+import '../styles/generated/snippets/snip-my4pq5wf-1.css';
+---
+<Base title="Kontakt" description="Ich habe meine ersten Erfahrungen mit sitereal gemacht" siteName="Übungsseite" canonical="https://sitereal.merkel-lab.de/contact" lang="de">
+  <Fragment slot="head">
+    <link rel="icon" href="/favicon.svg?v=71b5bc0159" type="image/svg+xml" />
+    <meta property="og:locale" content="de_DE" />
+    <meta name="author" content="Übungsseite" />
+  </Fragment>
+  <section builder-data-element="section">
+    <div builder-data-element="container">
+      <h2 builder-data-element="heading">Dies ist die Kontaktseite</h2>
+      <form builder-data-element="form" method="post" data-form="form-dkatfa" data-form-sent="Thank you — your message is on its way." data-form-failed="That did not go through. Please try again.">
+        <div builder-data-element="form-field" data-form-part="field">
+          <label builder-data-element="form-label" for="f-name-my7p3y6h53">Ihr Name</label>
+          <input builder-data-element="form-input" type="text" name="name" required="" id="f-name-my7p3y6h53" aria-describedby="f-name-my7p3y6h53-error" />
+          <span builder-data-element="form-error" data-form-part="error" id="f-name-my7p3y6h53-error"></span>
+        </div>
+        <div builder-data-element="form-field" data-form-part="field">
+          <label builder-data-element="form-label" for="f-email-my7p3y6h54">E-Mailadresse</label>
+          <input builder-data-element="form-input" type="email" name="email" autocomplete="email" required="" id="f-email-my7p3y6h54" aria-describedby="f-email-my7p3y6h54-error" />
+          <span builder-data-element="form-error" data-form-part="error" id="f-email-my7p3y6h54-error"></span>
+        </div>
+        <div builder-data-element="form-field" data-form-part="field">
+          <label builder-data-element="form-label" for="f-message-my7p3y6h55">Nachricht</label>
+          <textarea builder-data-element="form-textarea" name="message" rows="5" required="" id="f-message-my7p3y6h55" aria-describedby="f-message-my7p3y6h55-error"></textarea>
+          <span builder-data-element="form-error" data-form-part="error" id="f-message-my7p3y6h55-error"></span>
+        </div>
+        <div builder-data-element="form-trap" data-form-part="trap" aria-hidden="true">
+          <label builder-data-element="form-label">Company</label>
+          <input builder-data-element="form-input" type="text" name="company" tabindex="-1" autocomplete="off" />
+        </div>
+        <div builder-data-element="form-note" data-form-part="note" role="status" aria-live="polite"></div>
+        <button class="btn--primary" builder-data-element="button" type="submit">Senden</button>
+      </form>
+    </div>
+  </section>
+  <Fragment slot="body-end">
+  <script is:inline src="/scripts/form.js" defer></script>
+  </Fragment>
+</Base>
