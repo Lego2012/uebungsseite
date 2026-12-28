@@ -1477,8 +1477,8 @@
                         "collection": "5qnja2ic",
                         "collectionSlug": "artikel",
                         "itemName": "item",
-                        "sortBy": "created",
-                        "sortDir": "desc",
+                        "sortBy": "title",
+                        "sortDir": "asc",
                         "astroCollection": "artikel"
                       }
                     }
@@ -1503,7 +1503,7 @@
           "rules": [
             {
               "selector": ".artikel-archive__grid",
-              "css": "display: grid;\ngrid-template-columns: repeat(auto-fill, minmax(min(100%, max(18rem, 100% / (3 + 1) + 1px)), 1fr));\ngap: var(--content-spacing);"
+              "css": "display: grid;\ngrid-template-columns: repeat(auto-fill, minmax(min(100%, max(18rem, 100% / (4 + 1) + 1px)), 1fr));\ngap: var(--content-spacing);"
             }
           ]
         }
@@ -1531,7 +1531,8 @@
                   "id": "h2-my3dh1k6-260810",
                   "tag": "h1",
                   "attrs": {
-                    "builder-data-element": "heading"
+                    "builder-data-element": "heading",
+                    "data-ambient": "bounce"
                   },
                   "text": "Dies ist die Startseite"
                 },
@@ -1998,7 +1999,9 @@
     }
   },
   "emitted": {
+    "public/scripts/motion.js": "3a05f83b46bf6b6d",
     "public/scripts/nav.js": "a72c00765ce02ef4",
+    "public/scripts/popup.js": "2379da48cc60077d",
     "src/components/CTA.astro": "9dbc93a9249b61d0",
     "src/components/Footer.astro": "9024d4a4e96767fa",
     "src/components/Header.astro": "1f88f327b59efe59",
@@ -2009,19 +2012,20 @@
     "src/content/artikel/ein-responsives-grid-mit-sitereal.md": "57462fc75453f17d",
     "src/content/artikel/klassen-und-design-tokens.md": "cf8ae3499eaa9e3b",
     "src/content/artikel/sections-und-container-in-sitereal.md": "6b5cbbdaed4d7e70",
+    "src/content/artikel/vierte-karte.md": "c4d56c9be0b973c8",
     "src/data/artikel.js": "6374e31659fe2796",
     "src/layouts/Base.astro": "5a446e479359991b",
     "src/layouts/NotFound.astro": "fec574d2e2dbc90a",
     "src/pages/404.astro": "29d55422bae6a680",
-    "src/pages/artikel.astro": "78c093376b2b03a7",
+    "src/pages/artikel.astro": "b14145921b9e6b85",
     "src/pages/artikel/[...artikelEntry].astro": "5503490639c90bc3",
-    "src/pages/index.astro": "31102f3a48d45b76",
+    "src/pages/index.astro": "a1133845ba516c57",
     "src/pages/seite-drei.astro": "95c884229bc7a74c",
     "src/pages/seite-zwei.astro": "9ba2aa66d89e30b8",
     "src/pages/uebung.astro": "1e389dcf901e12a0",
     "src/styles/generated/framework.css": "5f47f30a21d6577f",
     "src/styles/generated/global.css": "7d22a15bf5a306ad",
-    "src/styles/generated/pages/artikel.css": "c01213f35069f81b",
+    "src/styles/generated/pages/artikel.css": "4ebe4f255fc1e602",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/snippets/snip-my4pq5wf-1.css": "091955c9ed324241",
     "src/styles/generated/templates/tpl-my368b0j-1.css": "18a11d93e353e27b",

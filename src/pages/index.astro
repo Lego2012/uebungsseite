@@ -10,10 +10,11 @@ import '../styles/generated/snippets/snip-my4pq5wf-1.css';
     <link rel="icon" href="/favicon.svg?v=71b5bc0159" type="image/svg+xml" />
     <meta property="og:locale" content="de_DE" />
     <meta name="author" content="Übungsseite" />
+    <script is:inline>(function(){var d=document.documentElement;if(!window.matchMedia||matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.setAttribute('data-motion-armed','');var s=document.createElement('style');s.textContent='[data-motion-armed] [data-motion],[data-motion-armed] [data-motion-stagger] *{opacity:0}';document.head.appendChild(s);setTimeout(function(){d.removeAttribute('data-motion-armed')},2500)})();</script>
   </Fragment>
   <section class="hero" builder-data-element="section">
     <div builder-data-element="container">
-      <h1 builder-data-element="heading">Dies ist die Startseite</h1>
+      <h1 builder-data-element="heading" data-ambient="bounce">Dies ist die Startseite</h1>
       <p builder-data-element="text">Das ist ein Übungstext für die Startseite.</p>
       <a class="btn--primary" builder-data-element="button" href="/uebung">Mehr erfahren</a>
     </div>
@@ -24,4 +25,7 @@ import '../styles/generated/snippets/snip-my4pq5wf-1.css';
       <p builder-data-element="text">Hier üben wir den Aufbau einer zweiten Sektion.</p>
     </div>
   </section>
+  <Fragment slot="body-end">
+  <script is:inline src="/scripts/motion.js" defer></script>
+  </Fragment>
 </Base>

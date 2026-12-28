@@ -8,7 +8,7 @@ import '../styles/generated/pages/artikel.css';
 import '../styles/generated/snippets/snip-my4pq5wf-1.css';
 import { entries as artikelEntriesData } from "../data/artikel.js";
 let artikelEntries: Record<string, any>[] = artikelEntriesData;
-artikelEntries = artikelEntries.slice().sort((a, b) => -1 * ((x, y) => typeof x === 'number' && typeof y === 'number' ? x - y : ((x) => x instanceof Date ? x.toISOString() : String(x ?? ''))(x).localeCompare(((x) => x instanceof Date ? x.toISOString() : String(x ?? ''))(y)))((a.data?.created ?? a.created), (b.data?.created ?? b.created)));
+artikelEntries = artikelEntries.slice().sort((a, b) => 1 * ((x, y) => typeof x === 'number' && typeof y === 'number' ? x - y : ((x) => x instanceof Date ? x.toISOString() : String(x ?? ''))(x).localeCompare(((x) => x instanceof Date ? x.toISOString() : String(x ?? ''))(y)))((a.data?.title ?? a.title), (b.data?.title ?? b.title)));
 ---
 <Base title="Artikel" siteName="Übungsseite" lang="de">
   <Fragment slot="head">
