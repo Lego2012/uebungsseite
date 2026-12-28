@@ -116,3 +116,7 @@
 #text {
   color: var(--white);
 }
+
+#cta__icon {
+  inline-size: 10rem; block-size: 10rem;
+}

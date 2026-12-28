@@ -470,6 +470,10 @@
         {
           "selector": "#text",
           "css": "color: var(--white);"
+        },
+        {
+          "selector": "#cta__icon",
+          "css": "inline-size: 10rem; block-size: 10rem;"
         }
       ]
     }
@@ -743,44 +747,55 @@
           },
           "children": [
             {
-              "id": "h2-my4ljxza-33397",
-              "tag": "h2",
+              "id": "div-my74h2ts-30998",
+              "tag": "div",
               "attrs": {
-                "builder-data-element": "heading"
+                "builder-data-element": "div",
+                "id": "cta__content"
               },
-              "text": "{props.headline}",
-              "classes": [
-                "cta__title"
-              ]
-            },
-            {
-              "id": "p-my4ljxza-33398",
-              "tag": "p",
-              "attrs": {
-                "builder-data-element": "text"
-              },
-              "text": "{props.body}"
-            },
-            {
-              "id": "a-my4ljxza-33399",
-              "tag": "a",
-              "attrs": {
-                "builder-data-element": "link",
-                "href": "{props.href}"
-              },
-              "text": "{props.linkText}",
-              "classes": [
-                "btn",
-                "cta__button"
-              ]
-            },
-            {
-              "id": "r-slot-d",
-              "tag": "slot",
-              "attrs": {
-                "builder-data-element": "slot"
-              },
-              "children": []
+              "children": [
+                {
+                  "id": "h2-my4ljxza-33397",
+                  "tag": "h2",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "{props.headline}",
+                  "classes": [
+                    "cta__title"
+                  ]
+                },
+                {
+                  "id": "p-my4ljxza-33398",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "{props.body}"
+                },
+                {
+                  "id": "a-my4ljxza-33399",
+                  "tag": "a",
+                  "attrs": {
+                    "builder-data-element": "link",
+                    "href": "{props.href}"
+                  },
+                  "text": "{props.linkText}",
+                  "classes": [
+                    "btn",
+                    "cta__button"
+                  ]
+                },
+                {
+                  "id": "r-slot-d",
+                  "tag": "slot",
+                  "attrs": {
+                    "builder-data-element": "slot"
+                  },
+                  "children": []
+                }
+              ],
+              "name": "Content"
             }
           ],
           "name": "CTA",
@@ -828,6 +843,10 @@
             {
               "selector": ".cta__title",
               "css": "@media (max-width: 390px) {\n  font-size: var(--h4);\n}"
+            },
+            {
+              "selector": "#cta__content",
+              "css": "display: flex;\nflex-wrap: wrap;\nflex-direction: column;"
             }
           ]
         }
@@ -1985,6 +2004,59 @@
                   "text": "Button"
                 }
               ]
+            },
+            {
+              "id": "cmp-my749xsy-9116",
+              "tag": "div",
+              "component": "cmp-my4ljxza-1",
+              "children": [
+                {
+                  "id": "p-my74b4tf-14587",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "Dieser Text steht im Slot des CTA."
+                }
+              ]
+            },
+            {
+              "id": "div-my74arzp-9117",
+              "tag": "div",
+              "component": "cmp-my4ljxza-1",
+              "children": [
+                {
+                  "id": "p-my74e36i-30997",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "Das Icon steht im Slot des CTA."
+                },
+                {
+                  "id": "div-my74c4e2-25527",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "svg-my74bs3p-20057",
+                      "tag": "svg",
+                      "attrs": {
+                        "builder-data-element": "icon",
+                        "xmlns": "http://www.w3.org/2000/svg",
+                        "viewBox": "0 0 24 24",
+                        "fill": "currentColor",
+                        "aria-hidden": "true",
+                        "id": "cta__icon"
+                      },
+                      "html": "<path d=\"M12 2 3 7v10l9 5 9-5V7l-9-5Zm0 2.3 6.5 3.6L12 11.5 5.5 7.9 12 4.3ZM5 9.6l6 3.3v6.8l-6-3.3V9.6Zm8 10.1v-6.8l6-3.3v6.8l-6 3.3Z\" />"
+                    }
+                  ],
+                  "name": "Icon Wrap"
+                }
+              ]
             }
           ]
         }
@@ -2002,7 +2074,7 @@
     "public/scripts/motion.js": "3a05f83b46bf6b6d",
     "public/scripts/nav.js": "a72c00765ce02ef4",
     "public/scripts/popup.js": "2379da48cc60077d",
-    "src/components/CTA.astro": "9dbc93a9249b61d0",
+    "src/components/CTA.astro": "572d62c07676c8a2",
     "src/components/Footer.astro": "9024d4a4e96767fa",
     "src/components/Header.astro": "1f88f327b59efe59",
     "src/components/Navigation.astro": "0b002f5a61d3a40b",
@@ -2022,9 +2094,9 @@
     "src/pages/index.astro": "a1133845ba516c57",
     "src/pages/seite-drei.astro": "95c884229bc7a74c",
     "src/pages/seite-zwei.astro": "9ba2aa66d89e30b8",
-    "src/pages/uebung.astro": "1e389dcf901e12a0",
+    "src/pages/uebung.astro": "a8120ce546362d76",
     "src/styles/generated/framework.css": "5f47f30a21d6577f",
-    "src/styles/generated/global.css": "7d22a15bf5a306ad",
+    "src/styles/generated/global.css": "f1ae1282bc4a5ac2",
     "src/styles/generated/pages/artikel.css": "4ebe4f255fc1e602",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/snippets/snip-my4pq5wf-1.css": "091955c9ed324241",
